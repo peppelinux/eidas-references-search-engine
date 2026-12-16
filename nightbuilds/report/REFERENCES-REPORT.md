@@ -1,6 +1,6 @@
 # Technical references report
 
-Generated: 2026-12-16T04:22:51.622305+00:00
+Generated: 2026-12-16T19:31:15.954311+00:00
 
 Open **`index.html`** in this folder for the interactive version.
 
@@ -8,12 +8,12 @@ Open **`index.html`** in this folder for the interactive version.
 
 | Metric | Count |
 |--------|------:|
-| Total references | 1403 |
-| Downloaded / unchanged | 1134 |
-| Unavailable | 269 |
+| Total references | 1388 |
+| Downloaded / unchanged | 1129 |
+| Unavailable | 259 |
 | Other | 0 |
 | Legal → specification links | 152 |
-| Specification → specification links | 4869 |
+| Specification → specification links | 4818 |
 
 ### By standardization body
 
@@ -21,10 +21,10 @@ Open **`index.html`** in this folder for the interactive version.
 |------|------:|-----------:|
 | ARF | 15 | 15 |
 | CEN | 3 | 0 |
-| ETSI | 56 | 46 |
+| ETSI | 55 | 43 |
 | IEEE | 20 | 0 |
-| IETF | 1070 | 1068 |
-| ISO-IEC | 204 | 0 |
+| IETF | 1068 | 1066 |
+| ISO-IEC | 192 | 0 |
 | ITU-T | 30 | 0 |
 | OpenID | 4 | 4 |
 | W3C | 1 | 1 |
@@ -72,15 +72,12 @@ the implementation of Zero-Knowl | attestation, attestations, attribute, attribu
 | EN 319 521 | 1.1.1 | Covers: e-delivery services, policy requirements, registered e-delivery services, security, trust services. | e-delivery services, policy requirements, registered e-delivery services, security, trust services | `ETSI/EN-319-521-V1.1.1` | [link](https://www.etsi.org/deliver/etsi_en/319500_319599/319521/01.01.01_60/en_319521v010101p.pdf) |
 | EN 319 522-1 | 1.2.1 | Covers: e-delivery services, registered e-delivery services, registered electronic mail. | e-delivery services, registered e-delivery services, registered electronic mail, 319, 522-1 | `ETSI/EN-319-522-1-V1.2.1` | [link](https://www.etsi.org/deliver/etsi_en/319500_319599/31952201/01.02.01_60/en_31952201v010201p.pdf) |
 | EN 319 522-2 | 1.2.1 | Covers: e-delivery services, registered e-delivery services, registered electronic mail. | e-delivery services, registered e-delivery services, registered electronic mail, 319, 522-2 | `ETSI/EN-319-522-2-V1.2.1` | [link](https://www.etsi.org/deliver/etsi_en/319500_319599/31952202/01.02.01_60/en_31952202v010201p.pdf) |
-| EN 319 522-3 | 1.2.1 | Covers: e-delivery services, registered e-delivery services, registered electronic mail. | e-delivery services, registered e-delivery services, registered electronic mail, 319, 522-3 | `ETSI/EN-319-522-3-V1.2.1` | [link](https://www.etsi.org/deliver/etsi_en/319500_319599/31952203/01.02.01_60/en_31952203v010201p.pdf) |
-| TR 119 476 | 1.2.1 | Covers: identity, trust services. | identity, trust services, 119, 476, attestation | `ETSI/TR-119-476-V1.2.1` | [link](https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.02.01_60/tr_119476v010201p.pdf) |
 | TS 101 861 | 1.4.1 | Covers: electronic signature, security. | electronic signature, security, 101, 861, algorithm | `ETSI/TS-101-861-V1.4.1` | [link](https://www.etsi.org/deliver/etsi_ts/101800_101899/101861/01.04.01_60/ts_101861v010401p.pdf) |
 | TS 102 176-1 | 2.0.0 | Covers: e-commerce, electronic signature, security. | e-commerce, electronic signature, security, 102, 176-1 | `ETSI/TS-102-176-1-V2.0.0` | [link](https://www.etsi.org/deliver/etsi_ts/102100_102199/10217601/02.00.00_60/ts_10217601v020000p.pdf) |
 | TS 119 101 | 1.1.1 | Covers: e-commerce, electronic signature, security, trust services. | e-commerce, electronic signature, security, trust services, 119 | `ETSI/TS-119-101-V1.1.1` | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/119101/01.01.01_60/ts_119101v010101p.pdf) |
 | TS 119 102-2 | 1.4.1 | Covers: electronic signature, trust services, validation. | electronic signature, trust services, validation, 119, 102-2 | `ETSI/TS-119-102-2-V1.4.1` | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/11910202/01.04.01_60/ts_11910202v010401p.pdf) |
 | TS 119 172-4 | 1.1.1 | Covers: e-commerce, electronic signature, trust services. | e-commerce, electronic signature, trust services, 119, 172-4 | `ETSI/TS-119-172-4-V1.1.1` | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/11917204/01.01.01_60/ts_11917204v010101p.pdf) |
 | TS 119 182-1 | 1.2.1 | Covers: electronic signature, JSON. | electronic signature, json, 119, 182-1, authorization | `ETSI/TS-119-182-1-V1.2.1` | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/11918201/01.02.01_60/ts_11918201v010201p.pdf) |
-| TS 119 411-5 | 2.1.1 | Covers: cyber security, electronic signature, extended validation certificate, internet, public key, security, trust ser | cyber security, electronic signature, extended validation certificate, internet, public key | `ETSI/TS-119-411-5-V2.1.1` | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_60/ts_11941105v020101p.pdf) |
 | TS 119 411-8 | 1.1.1 | Covers: e-commerce, electronic signature, EUDI wallet, security, trust services. | e-commerce, electronic signature, eudi wallet, security, trust services | `ETSI/TS-119-411-8-V1.1.1` | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11941108/01.01.01_60/ts_11941108v010101p.pdf) |
 | TS 119 412-6 | 1.2.1 | Covers: e-commerce, electronic signature, security, trust services. | e-commerce, electronic signature, security, trust services, 119 | `ETSI/TS-119-412-6-V1.2.1` | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11941206/01.02.01_60/ts_11941206v010201p.pdf) |
 | TS 119 431-1 | 1.3.1 | Covers: e-commerce, electronic signature, remote, security, trust services. | e-commerce, electronic signature, remote, security, trust services | `ETSI/TS-119-431-1-V1.3.1` | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11943101/01.03.01_60/ts_11943101v010301p.pdf) |
@@ -2114,8 +2111,6 @@ NIC: 32116 BBN-TENEX
  April 30, 1975
 
  Message Trans | 680, authentication, crl, key, subject | `IETF/RFC-680` | [link](https://www.rfc-editor.org/rfc/rfc680.txt) |
-| RFC 6818 | — | This document updates RFC 5280, the "Internet X.509 Public Key
- Infrastructure Certificate and Certificate Revocation Li | 6818, algorithm, certificate, certificates, crl | `IETF/RFC-6818` | [link](https://www.rfc-editor.org/rfc/rfc6818.txt) |
 | RFC 6819 | — | This document gives additional security considerations for OAuth,
  beyond those in the OAuth 2.0 specification, based on | 6819, authorization, credential, credentials, http | `IETF/RFC-6819` | [link](https://www.rfc-editor.org/rfc/rfc6819.txt) |
 | RFC 6838 | — | This document defines procedures for the specification and
@@ -2594,8 +2589,6 @@ Replaces: IEN 115 September 1981
  August 13, 198 | 822, delivery, presentation | `IETF/RFC-822` | [link](https://www.rfc-editor.org/rfc/rfc822.txt) |
 | RFC 8230 | — | The CBOR Object Signing and Encryption (COSE) specification defines
  cryptographic message encodings using Concise Binar | 8230, algorithm, algorithms, encryption, hash | `IETF/RFC-8230` | [link](https://www.rfc-editor.org/rfc/rfc8230.txt) |
-| RFC 8235 | — | This document describes the Schnorr non-interactive zero-knowledge
- (NIZK) proof, a non-interactive variant of the three | 8235, hash, http, identification, key | `IETF/RFC-8235` | [link](https://www.rfc-editor.org/rfc/rfc8235.txt) |
 | RFC 8246 | — | The immutable HTTP response Cache-Control extension allows servers to
  identify resources that will not be updated durin | 8246, http, https, key, license | `IETF/RFC-8246` | [link](https://www.rfc-editor.org/rfc/rfc8246.txt) |
 | RFC 8252 | — | OAuth 2.0 authorization requests from native apps should only be made
@@ -2898,12 +2891,14 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | CEN CEN/TS 18170 V2025 | 2025 | cited-by-eu-law, common-criteria, implementing-regulation, unavailable | [link](https://standards.cencenelec.eu/dyn/www/f?p=204:32:0::::FSP_PROJECT,FSP_LANG_ID:18170,25) |
 | CEN CEN/TS 419261 V2015 | 2015 | cited-by-eu-law, implementing-regulation, trust-services, unavailable | [link](https://standards.cencenelec.eu/dyn/www/f?p=204:32:0::::FSP_PROJECT,FSP_LANG_ID:419261,25) |
 | ETSI EN 319 403 V2.3.0 | 2.3.0 | 319-series, nested-reference, trust-services, unavailable | [link](https://www.etsi.org/deliver/etsi_en/319400_319499/319403/02.03.00_60/en_319403v020300p.pdf) |
+| ETSI EN 319 522-3 V1.2.1 | 1.2.1 | 319-series, cited-by-eu-law, implementing-regulation, trust-services, unavailabl | [link](https://www.etsi.org/deliver/etsi_en/319500_319599/31952203/01.02.01_60/en_31952203v010201p.pdf) |
 | ETSI EN 3191 22-1 V1.3.1 | 1.3.1 | 319-series, cited-by-eu-law, implementing-regulation, trust-services, unavailabl | [link](https://www.etsi.org/deliver/etsi_en/3191000_3191099/319102201/01.03.01_60/en_319102201v010301p.pdf) |
 | ETSI EN 319403-1 V2.3.1 | 2.3.1 | 319-series, cited-by-eu-law, implementing-regulation, trust-services, unavailabl | [link](https://www.etsi.org/deliver/etsi_en/3194000_3194099/319403001/02.03.01_60/en_319403001v020301p.pdf) |
-| ETSI TR 119 411-5 V2.1.1 | 2.1.1 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_tr/119400_119499/11941105/02.01.01_60/tr_11941105v020101p.pdf) |
+| ETSI TR 119 476 V1.2.1 | 1.2.1 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.02.01_60/tr_119476v010201p.pdf) |
 | ETSI TS 119 102-1 V1.3.1 | 1.3.1 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/11910201/01.03.01_60/ts_11910201v010301p.pdf) |
 | ETSI TS 119 162-1 V1.1.0 | 1.1.0 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/11916201/01.01.00_60/ts_11916201v010100p.pdf) |
 | ETSI TS 119 162-2 V1.1.0 | 1.1.0 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119100_119199/11916202/01.01.00_60/ts_11916202v010100p.pdf) |
+| ETSI TS 119 411-5 V2.1.1 | 2.1.1 | 119-series, cited-by-eu-law, implementing-regulation, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_60/ts_11941105v020101p.pdf) |
 | ETSI TS 119 412-1 V1.4.4 | 1.4.4 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11941201/01.04.04_60/ts_11941201v010404p.pdf) |
 | ETSI TS 119 412-4 V1.1.1 | 1.1.1 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/11941204/01.01.01_60/ts_11941204v010101p.pdf) |
 | ETSI TS 119 422 V1.1.0 | 1.1.0 | 119-series, nested-reference, unavailable | [link](https://www.etsi.org/deliver/etsi_ts/119400_119499/119422/01.01.00_60/ts_119422v010100p.pdf) |
@@ -2956,13 +2951,10 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | ISO-IEC ISO 17442-1 V2020 | 2020 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+17442-1) |
 | ISO-IEC ISO 17799 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+17799) |
 | ISO-IEC ISO 18013-5 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+18013-5) |
-| ISO-IEC ISO 18013-7 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+18013-7) |
 | ISO-IEC ISO 18033 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+18033) |
 | ISO-IEC ISO 18045 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+18045) |
-| ISO-IEC ISO 18370-2 V2016 | 2016 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+18370-2) |
 | ISO-IEC ISO 19005 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+19005) |
 | ISO-IEC ISO 19794-5 | — | cited-by-eu-law, implementing-regulation, unavailable | [link](https://www.iso.org/search.html?q=ISO+19794-5) |
-| ISO-IEC ISO 20008-2 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+20008-2) |
 | ISO-IEC ISO 20022 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+20022) |
 | ISO-IEC ISO 2022 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+2022) |
 | ISO-IEC ISO 22301 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO+22301) |
@@ -3050,13 +3042,10 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | ISO-IEC ISO/IEC 17067 V2013 | 2013 | cited-by-eu-law, implementing-regulation, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+17067) |
 | ISO-IEC ISO/IEC 18013 | — | cited-by-eu-law, implementing-regulation, nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18013) |
 | ISO-IEC ISO/IEC 18013-5 V2021 | 2021 | cited-by-eu-law, implementing-regulation, nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18013-5) |
-| ISO-IEC ISO/IEC 18013-7 V2025 | 2025 | cited-by-eu-law, implementing-regulation, nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18013-7) |
+| ISO-IEC ISO/IEC 18013-7 V2025 | 2025 | cited-by-eu-law, implementing-regulation, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18013-7) |
 | ISO-IEC ISO/IEC 18014-2 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18014-2) |
 | ISO-IEC ISO/IEC 18033-2 V2010 | 2010 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18033-2) |
 | ISO-IEC ISO/IEC 18045 V2022 | 2022 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18045) |
-| ISO-IEC ISO/IEC 18370 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18370) |
-| ISO-IEC ISO/IEC 18370-1 V2016 | 2016 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18370-1) |
-| ISO-IEC ISO/IEC 18370-2 V2016 | 2016 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18370-2) |
 | ISO-IEC ISO/IEC 19011 V2011 | 2011 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+19011) |
 | ISO-IEC ISO/IEC 19757-2 V2008 | 2008 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+19757-2) |
 | ISO-IEC ISO/IEC 19790 V2025 | 2025 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+19790) |
@@ -3065,24 +3054,19 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | ISO-IEC ISO/IEC 19795-1 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+19795-1) |
 | ISO-IEC ISO/IEC 19989-1 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+19989-1) |
 | ISO-IEC ISO/IEC 19989-3 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+19989-3) |
-| ISO-IEC ISO/IEC 20008 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008) |
 | ISO-IEC ISO/IEC 20008-1 V2013 | 2013 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008-1) |
-| ISO-IEC ISO/IEC 20008-2 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008-2) |
-| ISO-IEC ISO/IEC 20008-3 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008-3) |
 | ISO-IEC ISO/IEC 20059 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20059) |
 | ISO-IEC ISO/IEC 2022 V1994 | 1994 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+2022) |
 | ISO-IEC ISO/IEC 21320-1 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+21320-1) |
 | ISO-IEC ISO/IEC 22537 V2006 | 2006 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+22537) |
 | ISO-IEC ISO/IEC 23220 | — | unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220) |
 | ISO-IEC ISO/IEC 23220-2 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220-2) |
-| ISO-IEC ISO/IEC 23220-3 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220-3) |
-| ISO-IEC ISO/IEC 23220-4 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220-4) |
+| ISO-IEC ISO/IEC 23220-4 | — | unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220-4) |
 | ISO-IEC ISO/IEC 27000 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27000) |
 | ISO-IEC ISO/IEC 27001 V2022 | 2022 | cited-by-eu-law, implementing-regulation, nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27001) |
 | ISO-IEC ISO/IEC 27002 V2022 | 2022 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27002) |
 | ISO-IEC ISO/IEC 27005 V2022 | 2022 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27005) |
 | ISO-IEC ISO/IEC 27006 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27006) |
-| ISO-IEC ISO/IEC 27565 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27565) |
 | ISO-IEC ISO/IEC 27701 V2019 | 2019 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27701) |
 | ISO-IEC ISO/IEC 29100 V2011 | 2011 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+29100) |
 | ISO-IEC ISO/IEC 29500-2 V2021 | 2021 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+29500-2) |
@@ -3124,7 +3108,6 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | ISO-IEC ISO/IEC 9594-6 V2008 | 2008 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9594-6) |
 | ISO-IEC ISO/IEC 9594-7 V1997 | 1997 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9594-7) |
 | ISO-IEC ISO/IEC 9594-8 V2020 | 2020 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9594-8) |
-| ISO-IEC ISO/IEC 9796 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9796) |
 | ISO-IEC ISO/IEC 9796-1 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9796-1) |
 | ISO-IEC ISO/IEC 9796-2 V2010 | 2010 | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9796-2) |
 | ISO-IEC ISO/IEC 9798 | — | nested-reference, unavailable | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9798) |
@@ -3621,50 +3604,6 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | ETSI EN 319 522-2 V1.2.1 | IETF RFC 3061 | [link](https://www.rfc-editor.org/rfc/rfc3061.txt) | [online](https://www.rfc-editor.org/rfc/rfc3061.txt) · `ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf) |
 | ETSI EN 319 522-2 V1.2.1 | IETF RFC 4122 | [link](https://www.rfc-editor.org/rfc/rfc4122.txt) | [online](https://www.rfc-editor.org/rfc/rfc4122.txt) · `ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf) |
 | ETSI EN 319 522-2 V1.2.1 | IETF RFC 5322 | [link](https://www.rfc-editor.org/rfc/rfc5322.txt) | [online](https://www.rfc-editor.org/rfc/rfc5322.txt) · `ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf) |
-| ETSI EN 319 522-3 V1.2.1 | IETF RFC 3061 | [link](https://www.rfc-editor.org/rfc/rfc3061.txt) | [online](https://www.rfc-editor.org/rfc/rfc3061.txt) · `ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf) |
-| ETSI EN 319 522-3 V1.2.1 | IETF RFC 5035 | [link](https://www.rfc-editor.org/rfc/rfc5035.txt) | [online](https://www.rfc-editor.org/rfc/rfc5035.txt) · `ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf) |
-| ETSI EN 319 522-3 V1.2.1 | IETF RFC 5322 | [link](https://www.rfc-editor.org/rfc/rfc5322.txt) | [online](https://www.rfc-editor.org/rfc/rfc5322.txt) · `ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf) |
-| ETSI EN 319 522-3 V1.2.1 | IETF RFC 5646 | [link](https://www.rfc-editor.org/rfc/rfc5646.txt) | [online](https://www.rfc-editor.org/rfc/rfc5646.txt) · `ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf) |
-| ETSI EN 319 522-3 V1.2.1 | IETF RFC 7522 | [link](https://www.rfc-editor.org/rfc/rfc7522.txt) | [online](https://www.rfc-editor.org/rfc/rfc7522.txt) · `ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 5280 | [link](https://www.rfc-editor.org/rfc/rfc5280.txt) | [online](https://www.rfc-editor.org/rfc/rfc5280.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 5652 | [link](https://www.rfc-editor.org/rfc/rfc5652.txt) | [online](https://www.rfc-editor.org/rfc/rfc5652.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 5755 | [link](https://www.rfc-editor.org/rfc/rfc5755.txt) | [online](https://www.rfc-editor.org/rfc/rfc5755.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 6066 | [link](https://www.rfc-editor.org/rfc/rfc6066.txt) | [online](https://www.rfc-editor.org/rfc/rfc6066.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 6749 | [link](https://www.rfc-editor.org/rfc/rfc6749.txt) | [online](https://www.rfc-editor.org/rfc/rfc6749.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 6818 | [link](https://www.rfc-editor.org/rfc/rfc6818.txt) | [online](https://www.rfc-editor.org/rfc/rfc6818.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 6960 | [link](https://www.rfc-editor.org/rfc/rfc6960.txt) | [online](https://www.rfc-editor.org/rfc/rfc6960.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 7049 | [link](https://www.rfc-editor.org/rfc/rfc7049.txt) | [online](https://www.rfc-editor.org/rfc/rfc7049.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 7515 | [link](https://www.rfc-editor.org/rfc/rfc7515.txt) | [online](https://www.rfc-editor.org/rfc/rfc7515.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 7516 | [link](https://www.rfc-editor.org/rfc/rfc7516.txt) | [online](https://www.rfc-editor.org/rfc/rfc7516.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 7519 | [link](https://www.rfc-editor.org/rfc/rfc7519.txt) | [online](https://www.rfc-editor.org/rfc/rfc7519.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 8152 | [link](https://www.rfc-editor.org/rfc/rfc8152.txt) | [online](https://www.rfc-editor.org/rfc/rfc8152.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 8235 | [link](https://www.rfc-editor.org/rfc/rfc8235.txt) | [online](https://www.rfc-editor.org/rfc/rfc8235.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 8259 | [link](https://www.rfc-editor.org/rfc/rfc8259.txt) | [online](https://www.rfc-editor.org/rfc/rfc8259.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 8610 | [link](https://www.rfc-editor.org/rfc/rfc8610.txt) | [online](https://www.rfc-editor.org/rfc/rfc8610.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF RFC 9162 | [link](https://www.rfc-editor.org/rfc/rfc9162.txt) | [online](https://www.rfc-editor.org/rfc/rfc9162.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF SD-JWT | [link](https://www.rfc-editor.org/rfc/rfc9901.txt) | [online](https://www.rfc-editor.org/rfc/rfc9901.txt) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | IETF SD-JWT VC | [link](https://www.ietf.org/archive/id/draft-ietf-oauth-sd-jwt-vc-17.html) | [online](https://www.ietf.org/archive/id/draft-ietf-oauth-sd-jwt-vc-17.html) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO 18013-7 | [link](https://www.iso.org/search.html?q=ISO+18013-7) | [online](https://www.iso.org/search.html?q=ISO+18013-7) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO 18370-2 V2016 | [link](https://www.iso.org/search.html?q=ISO+18370-2) | [online](https://www.iso.org/search.html?q=ISO+18370-2) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO 20008-2 | [link](https://www.iso.org/search.html?q=ISO+20008-2) | [online](https://www.iso.org/search.html?q=ISO+20008-2) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 18013-5 V2021 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18013-5) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+18013-5) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 18013-7 V2025 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18013-7) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+18013-7) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 18370 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18370) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+18370) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 18370-1 V2016 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18370-1) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+18370-1) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 18370-2 V2016 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+18370-2) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+18370-2) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 20008 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+20008) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 20008-1 V2013 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008-1) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+20008-1) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 20008-2 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008-2) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+20008-2) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 20008-3 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+20008-3) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+20008-3) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 23220-3 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220-3) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+23220-3) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 23220-4 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+23220-4) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+23220-4) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 27001 V2022 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27001) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+27001) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 27002 V2022 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27002) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+27002) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 27565 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+27565) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+27565) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | ISO-IEC ISO/IEC 9796 | [link](https://www.iso.org/search.html?q=ISO%2FIEC+9796) | [online](https://www.iso.org/search.html?q=ISO%2FIEC+9796) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | OpenID OpenID4VC-HAIP V1.0 | [link](https://openid.net/specs/openid4vc-high-assurance-interoperability-profile-1_0-final.html) | [online](https://openid.net/specs/openid4vc-high-assurance-interoperability-profile-1_0-final.html) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | OpenID OpenID4VCI V1.0 | [link](https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html) | [online](https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
-| ETSI TR 119 476 V1.2.1 | OpenID OpenID4VP V1.0 | [link](https://openid.net/specs/openid-4-verifiable-presentations-1_0.html) | [online](https://openid.net/specs/openid-4-verifiable-presentations-1_0.html) · `ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf) |
 | ETSI TS 101 861 V1.4.1 | IETF RFC 2459 | [link](https://www.rfc-editor.org/rfc/rfc2459.txt) | [online](https://www.rfc-editor.org/rfc/rfc2459.txt) · `ETSI/TS-101-861-V1.4.1/TS-101-861-V1.4.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-101-861-V1.4.1/TS-101-861-V1.4.1.pdf) |
 | ETSI TS 101 861 V1.4.1 | IETF RFC 2630 | [link](https://www.rfc-editor.org/rfc/rfc2630.txt) | [online](https://www.rfc-editor.org/rfc/rfc2630.txt) · `ETSI/TS-101-861-V1.4.1/TS-101-861-V1.4.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-101-861-V1.4.1/TS-101-861-V1.4.1.pdf) |
 | ETSI TS 101 861 V1.4.1 | IETF RFC 3161 | [link](https://www.rfc-editor.org/rfc/rfc3161.txt) | [online](https://www.rfc-editor.org/rfc/rfc3161.txt) · `ETSI/TS-101-861-V1.4.1/TS-101-861-V1.4.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-101-861-V1.4.1/TS-101-861-V1.4.1.pdf) |
@@ -3708,13 +3647,6 @@ made by an issuer , such as a driver's | model, algorithm, attestation, attestat
 | ETSI TS 119 182-1 V1.2.1 | ISO-IEC ISO 8601-1 V2019 | [link](https://www.iso.org/search.html?q=ISO+8601-1) | [online](https://www.iso.org/search.html?q=ISO+8601-1) · `ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf) |
 | ETSI TS 119 182-1 V1.2.1 | ITU-T ITU-T X.509 | [link](https://www.itu.int/rec/T-REC-X-509/en) | [online](https://www.itu.int/rec/T-REC-X-509/en) · `ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf) |
 | ETSI TS 119 182-1 V1.2.1 | W3C vc-data-model V1.1 | [link](https://www.w3.org/TR/vc-data-model/) | [online](https://www.w3.org/TR/vc-data-model/) · `ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | ETSI TR 119 411-5 V2.1.1 | [link](https://www.etsi.org/deliver/etsi_tr/119400_119499/11941105/02.01.01_60/tr_11941105v020101p.pdf) | [online](https://www.etsi.org/deliver/etsi_tr/119400_119499/11941105/02.01.01_60/tr_11941105v020101p.pdf) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | IETF RFC 7515 | [link](https://www.rfc-editor.org/rfc/rfc7515.txt) | [online](https://www.rfc-editor.org/rfc/rfc7515.txt) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | IETF RFC 7518 | [link](https://www.rfc-editor.org/rfc/rfc7518.txt) | [online](https://www.rfc-editor.org/rfc/rfc7518.txt) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | IETF RFC 7519 | [link](https://www.rfc-editor.org/rfc/rfc7519.txt) | [online](https://www.rfc-editor.org/rfc/rfc7519.txt) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | IETF RFC 8288 | [link](https://www.rfc-editor.org/rfc/rfc8288.txt) | [online](https://www.rfc-editor.org/rfc/rfc8288.txt) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | IETF RFC 8446 | [link](https://www.rfc-editor.org/rfc/rfc8446.txt) | [online](https://www.rfc-editor.org/rfc/rfc8446.txt) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
-| ETSI TS 119 411-5 V2.1.1 | ITU-T ITU-T X.680 | [link](https://www.itu.int/rec/T-REC-X-680/en) | [online](https://www.itu.int/rec/T-REC-X-680/en) · `ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf) |
 | ETSI TS 119 411-8 V1.1.1 | IETF RFC 3647 | [link](https://www.rfc-editor.org/rfc/rfc3647.txt) | [online](https://www.rfc-editor.org/rfc/rfc3647.txt) · `ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf) |
 | ETSI TS 119 411-8 V1.1.1 | IETF RFC 5280 | [link](https://www.rfc-editor.org/rfc/rfc5280.txt) | [online](https://www.rfc-editor.org/rfc/rfc5280.txt) · `ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf) |
 | ETSI TS 119 411-8 V1.1.1 | IETF RFC 9162 | [link](https://www.rfc-editor.org/rfc/rfc9162.txt) | [online](https://www.rfc-editor.org/rfc/rfc9162.txt) · `ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf` — md:—, html:—, [pdf](../referenced-standards/standards/ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf) |
@@ -8261,12 +8193,10 @@ flowchart LR
   ETSI_EN_319_521_V1_1_1["ETSI EN 319 521<br/>V1.1.1"]:::specOk
   ETSI_EN_319_522_1_V1_2_1["ETSI EN 319 522-1<br/>V1.2.1"]:::specOk
   ETSI_EN_319_522_2_V1_2_1["ETSI EN 319 522-2<br/>V1.2.1"]:::specOk
-  ETSI_EN_319_522_3_V1_2_1["ETSI EN 319 522-3<br/>V1.2.1"]:::specOk
+  ETSI_EN_319_522_3_V1_2_1["ETSI EN 319 522-3<br/>V1.2.1"]:::spec
   ETSI_EN_3191_22_1_V1_3_1["ETSI EN 3191 22-1<br/>V1.3.1"]:::spec
   ETSI_EN_319403_1_V2_3_1["ETSI EN 319403-1<br/>V2.3.1"]:::spec
-  ETSI_TR_119_411_5_V2_1_1["ETSI TR 119 411-5<br/>V2.1.1"]:::spec
-  ETSI_TS_119_411_5_V2_1_1["ETSI TS 119 411-5<br/>V2.1.1"]:::specOk
-  ETSI_TR_119_476_V1_2_1["ETSI TR 119 476<br/>V1.2.1"]:::specOk
+  ETSI_TR_119_476_V1_2_1["ETSI TR 119 476<br/>V1.2.1"]:::spec
   ETSI_TS_101_861_V1_4_1["ETSI TS 101 861<br/>V1.4.1"]:::specOk
   ETSI_TS_102_176_1_V2_0_0["ETSI TS 102 176-1<br/>V2.0.0"]:::specOk
   IETF_RFC_4998["IETF RFC 4998"]:::specOk
@@ -8278,6 +8208,7 @@ flowchart LR
   ETSI_TS_119_162_2_V1_1_0["ETSI TS 119 162-2<br/>V1.1.0"]:::spec
   ETSI_TS_119_172_4_V1_1_1["ETSI TS 119 172-4<br/>V1.1.1"]:::specOk
   ETSI_TS_119_182_1_V1_2_1["ETSI TS 119 182-1<br/>V1.2.1"]:::specOk
+  ETSI_TS_119_411_5_V2_1_1["ETSI TS 119 411-5<br/>V2.1.1"]:::spec
   ETSI_TS_119_411_8_V1_1_1["ETSI TS 119 411-8<br/>V1.1.1"]:::specOk
   legal_2026_1730["2026-1730<br/>Amending CIR 2025/848 — Relying Party Registr..."]:::legal
   ETSI_TS_119_412_1_V1_4_4["ETSI TS 119 412-1<br/>V1.4.4"]:::spec
@@ -9217,7 +9148,6 @@ flowchart LR
   IETF_RFC_6797["IETF RFC 6797"]:::specOk
   IETF_RFC_680["IETF RFC 680"]:::specOk
   IETF_RFC_713["IETF RFC 713"]:::specOk
-  IETF_RFC_6818["IETF RFC 6818"]:::specOk
   IETF_RFC_6839["IETF RFC 6839"]:::specOk
   IETF_RFC_6874["IETF RFC 6874"]:::specOk
   IETF_RFC_6891["IETF RFC 6891"]:::specOk
@@ -9332,7 +9262,6 @@ flowchart LR
   IETF_RFC_822["IETF RFC 822"]:::specOk
   IETF_RFC_850["IETF RFC 850"]:::specOk
   IETF_RFC_8230["IETF RFC 8230"]:::specOk
-  IETF_RFC_8235["IETF RFC 8235"]:::specOk
   IETF_RFC_8252["IETF RFC 8252"]:::specOk
   IETF_RFC_8305["IETF RFC 8305"]:::specOk
   IETF_RFC_8307["IETF RFC 8307"]:::specOk
@@ -9418,13 +9347,10 @@ flowchart LR
   ISO_IEC_ISO_17442_1_V2020["ISO-IEC ISO 17442-1<br/>V2020"]:::spec
   ISO_IEC_ISO_17799["ISO-IEC ISO 17799"]:::spec
   ISO_IEC_ISO_18013_5["ISO-IEC ISO 18013-5"]:::spec
-  ISO_IEC_ISO_18013_7["ISO-IEC ISO 18013-7"]:::spec
   ISO_IEC_ISO_18033["ISO-IEC ISO 18033"]:::spec
   ISO_IEC_ISO_18045["ISO-IEC ISO 18045"]:::spec
-  ISO_IEC_ISO_18370_2_V2016["ISO-IEC ISO 18370-2<br/>V2016"]:::spec
   ISO_IEC_ISO_19005["ISO-IEC ISO 19005"]:::spec
   ISO_IEC_ISO_19794_5["ISO-IEC ISO 19794-5"]:::spec
-  ISO_IEC_ISO_20008_2["ISO-IEC ISO 20008-2"]:::spec
   ISO_IEC_ISO_20022["ISO-IEC ISO 20022"]:::spec
   ISO_IEC_ISO_2022["ISO-IEC ISO 2022"]:::spec
   ISO_IEC_ISO_22301["ISO-IEC ISO 22301"]:::spec
@@ -9518,9 +9444,6 @@ flowchart LR
   ISO_IEC_ISO_IEC_18014_2["ISO-IEC ISO/IEC 18014-2"]:::spec
   ISO_IEC_ISO_IEC_18033_2_V2010["ISO-IEC ISO/IEC 18033-2<br/>V2010"]:::spec
   ISO_IEC_ISO_IEC_18045_V2022["ISO-IEC ISO/IEC 18045<br/>V2022"]:::spec
-  ISO_IEC_ISO_IEC_18370["ISO-IEC ISO/IEC 18370"]:::spec
-  ISO_IEC_ISO_IEC_18370_1_V2016["ISO-IEC ISO/IEC 18370-1<br/>V2016"]:::spec
-  ISO_IEC_ISO_IEC_18370_2_V2016["ISO-IEC ISO/IEC 18370-2<br/>V2016"]:::spec
   ISO_IEC_ISO_IEC_19011_V2011["ISO-IEC ISO/IEC 19011<br/>V2011"]:::spec
   ISO_IEC_ISO_IEC_19757_2_V2008["ISO-IEC ISO/IEC 19757-2<br/>V2008"]:::spec
   ISO_IEC_ISO_IEC_19790_V2025["ISO-IEC ISO/IEC 19790<br/>V2025"]:::spec
@@ -9529,17 +9452,13 @@ flowchart LR
   ISO_IEC_ISO_IEC_19795_1["ISO-IEC ISO/IEC 19795-1"]:::spec
   ISO_IEC_ISO_IEC_19989_1["ISO-IEC ISO/IEC 19989-1"]:::spec
   ISO_IEC_ISO_IEC_19989_3["ISO-IEC ISO/IEC 19989-3"]:::spec
-  ISO_IEC_ISO_IEC_20008["ISO-IEC ISO/IEC 20008"]:::spec
   ISO_IEC_ISO_IEC_20008_1_V2013["ISO-IEC ISO/IEC 20008-1<br/>V2013"]:::spec
-  ISO_IEC_ISO_IEC_20008_2["ISO-IEC ISO/IEC 20008-2"]:::spec
-  ISO_IEC_ISO_IEC_20008_3["ISO-IEC ISO/IEC 20008-3"]:::spec
   ISO_IEC_ISO_IEC_20059["ISO-IEC ISO/IEC 20059"]:::spec
   ISO_IEC_ISO_IEC_2022_V1994["ISO-IEC ISO/IEC 2022<br/>V1994"]:::spec
   ISO_IEC_ISO_IEC_21320_1["ISO-IEC ISO/IEC 21320-1"]:::spec
   ISO_IEC_ISO_IEC_22537_V2006["ISO-IEC ISO/IEC 22537<br/>V2006"]:::spec
   ISO_IEC_ISO_IEC_23220["ISO-IEC ISO/IEC 23220"]:::spec
   ISO_IEC_ISO_IEC_23220_2["ISO-IEC ISO/IEC 23220-2"]:::spec
-  ISO_IEC_ISO_IEC_23220_3["ISO-IEC ISO/IEC 23220-3"]:::spec
   ISO_IEC_ISO_IEC_23220_4["ISO-IEC ISO/IEC 23220-4"]:::spec
   ISO_IEC_ISO_IEC_27000["ISO-IEC ISO/IEC 27000"]:::spec
   ISO_IEC_ISO_IEC_27001_V2022["ISO-IEC ISO/IEC 27001<br/>V2022"]:::spec
@@ -9547,7 +9466,6 @@ flowchart LR
   ISO_IEC_ISO_IEC_27002_V2022["ISO-IEC ISO/IEC 27002<br/>V2022"]:::spec
   ISO_IEC_ISO_IEC_27005_V2022["ISO-IEC ISO/IEC 27005<br/>V2022"]:::spec
   ISO_IEC_ISO_IEC_27006["ISO-IEC ISO/IEC 27006"]:::spec
-  ISO_IEC_ISO_IEC_27565["ISO-IEC ISO/IEC 27565"]:::spec
   ISO_IEC_ISO_IEC_27701_V2019["ISO-IEC ISO/IEC 27701<br/>V2019"]:::spec
   ISO_IEC_ISO_IEC_29100_V2011["ISO-IEC ISO/IEC 29100<br/>V2011"]:::spec
   ISO_IEC_ISO_IEC_29500_2_V2021["ISO-IEC ISO/IEC 29500-2<br/>V2021"]:::spec
@@ -9589,7 +9507,6 @@ flowchart LR
   ISO_IEC_ISO_IEC_9594_6_V2008["ISO-IEC ISO/IEC 9594-6<br/>V2008"]:::spec
   ISO_IEC_ISO_IEC_9594_7_V1997["ISO-IEC ISO/IEC 9594-7<br/>V1997"]:::spec
   ISO_IEC_ISO_IEC_9594_8_V2020["ISO-IEC ISO/IEC 9594-8<br/>V2020"]:::spec
-  ISO_IEC_ISO_IEC_9796["ISO-IEC ISO/IEC 9796"]:::spec
   ISO_IEC_ISO_IEC_9796_1["ISO-IEC ISO/IEC 9796-1"]:::spec
   ISO_IEC_ISO_IEC_9796_2_V2010["ISO-IEC ISO/IEC 9796-2<br/>V2010"]:::spec
   ISO_IEC_ISO_IEC_9798["ISO-IEC ISO/IEC 9798"]:::spec
@@ -9682,7 +9599,6 @@ flowchart LR
   legal_2025_1944 -->|cites| ETSI_EN_319_522_3_V1_2_1
   legal_2024_2979 -->|cites| ETSI_EN_3191_22_1_V1_3_1
   legal_2025_2162 -->|cites| ETSI_EN_319403_1_V2_3_1
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| ETSI_TR_119_411_5_V2_1_1
   ARF_TS04_V1_0_1 -.->|references| ETSI_TR_119_476_V1_2_1
   ETSI_EN_319_422_V1_1_1 -.->|references| ETSI_TS_101_861_V1_4_1
   IETF_RFC_4998 -.->|references| ETSI_TS_102_176_1_V2_0_0
@@ -11273,7 +11189,6 @@ flowchart LR
   IETF_RFC_4949 -.->|references| IETF_RFC_3060
   ETSI_EN_319_132_1_V1_3_1 -.->|references| IETF_RFC_3061
   ETSI_EN_319_522_2_V1_2_1 -.->|references| IETF_RFC_3061
-  ETSI_EN_319_522_3_V1_2_1 -.->|references| IETF_RFC_3061
   ETSI_TS_119_102_2_V1_4_1 -.->|references| IETF_RFC_3061
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_3061
   IETF_RFC_5141 -.->|references| IETF_RFC_3061
@@ -12156,7 +12071,6 @@ flowchart LR
   IETF_RFC_6960 -.->|references| IETF_RFC_5019
   ETSI_EN_319_122_1_V1_3_1 -.->|references| IETF_RFC_5035
   ETSI_EN_319_132_1_V1_3_1 -.->|references| IETF_RFC_5035
-  ETSI_EN_319_522_3_V1_2_1 -.->|references| IETF_RFC_5035
   ETSI_TS_119_102_2_V1_4_1 -.->|references| IETF_RFC_5035
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_5035
   IETF_RFC_5816 -.->|references| IETF_RFC_5035
@@ -12324,7 +12238,6 @@ flowchart LR
   ETSI_EN_319_412_3_V1_3_1 -.->|references| IETF_RFC_5280
   ETSI_EN_319_412_5_V2_6_0 -.->|references| IETF_RFC_5280
   ETSI_EN_319_421_V1_3_1 -.->|references| IETF_RFC_5280
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_5280
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_5280
   ETSI_TS_119_411_8_V1_1_1 -.->|references| IETF_RFC_5280
   ETSI_TS_119_412_6_V1_2_1 -.->|references| IETF_RFC_5280
@@ -12370,7 +12283,6 @@ flowchart LR
   ARF_TS02_V1_0_1 -.->|references| IETF_RFC_5322
   ARF_TS05_V1_2_1 -.->|references| IETF_RFC_5322
   ETSI_EN_319_522_2_V1_2_1 -.->|references| IETF_RFC_5322
-  ETSI_EN_319_522_3_V1_2_1 -.->|references| IETF_RFC_5322
   ETSI_TS_119_475_V1_2_1 -.->|references| IETF_RFC_5322
   ETSI_TS_119_612_V2_4_1 -.->|references| IETF_RFC_5322
   IETF_RFC_5321 -.->|references| IETF_RFC_5322
@@ -12400,7 +12312,6 @@ flowchart LR
   IETF_RFC_6125 -.->|references| IETF_RFC_5630
   IETF_RFC_5646 -.->|references| IETF_RFC_5645
   ARF_TS12_V1_0_1 -.->|references| IETF_RFC_5646
-  ETSI_EN_319_522_3_V1_2_1 -.->|references| IETF_RFC_5646
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_RFC_5646
   ETSI_TS_119_475_V1_2_1 -.->|references| IETF_RFC_5646
   ETSI_TS_119_602_V1_1_1 -.->|references| IETF_RFC_5646
@@ -12419,7 +12330,6 @@ flowchart LR
   ETSI_EN_319_102_1_V1_4_1 -.->|references| IETF_RFC_5652
   ETSI_EN_319_122_1_V1_3_1 -.->|references| IETF_RFC_5652
   ETSI_EN_319_142_1_V1_2_1 -.->|references| IETF_RFC_5652
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_5652
   IETF_RFC_5753 -.->|references| IETF_RFC_5652
   IETF_RFC_5755 -.->|references| IETF_RFC_5652
   IETF_RFC_5816 -.->|references| IETF_RFC_5652
@@ -12530,7 +12440,6 @@ flowchart LR
   IETF_RFC_5753 -.->|references| IETF_RFC_5754
   IETF_RFC_8551 -.->|references| IETF_RFC_5754
   ETSI_EN_319_122_1_V1_3_1 -.->|references| IETF_RFC_5755
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_5755
   ETSI_TS_119_412_6_V1_2_1 -.->|references| IETF_RFC_5755
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_RFC_5755
   IETF_RFC_5912 -.->|references| IETF_RFC_5755
@@ -12618,7 +12527,6 @@ flowchart LR
   IETF_RFC_6268 -.->|references| IETF_RFC_6025
   IETF_RFC_7517 -.->|references| IETF_RFC_6030
   IETF_RFC_6365 -.->|references| IETF_RFC_6055
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_6066
   IETF_RFC_6125 -.->|references| IETF_RFC_6066
   IETF_RFC_7525 -.->|references| IETF_RFC_6066
   IETF_RFC_7540 -.->|references| IETF_RFC_6066
@@ -12760,7 +12668,6 @@ flowchart LR
   IETF_RFC_7157 -.->|references| IETF_RFC_6724
   IETF_RFC_7157 -.->|references| IETF_RFC_6731
   IETF_RFC_7156 -.->|references| IETF_RFC_6733
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_6749
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_RFC_6749
   ETSI_TS_119_472_2_V1_2_1 -.->|references| IETF_RFC_6749
   ETSI_TS_119_478_V1_1_1 -.->|references| IETF_RFC_6749
@@ -12803,7 +12710,6 @@ flowchart LR
   IETF_RFC_7525 -.->|references| IETF_RFC_6797
   IETF_RFC_0713 -.->|references| IETF_RFC_680
   IETF_RFC_713 -.->|references| IETF_RFC_680
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_6818
   ETSI_TS_119_478_V1_1_1 -.->|references| IETF_RFC_6819
   IETF_RFC_7636 -.->|references| IETF_RFC_6819
   IETF_RFC_9101 -.->|references| IETF_RFC_6819
@@ -12863,7 +12769,6 @@ flowchart LR
   ETSI_EN_319_411_1_V1_5_1 -.->|references| IETF_RFC_6960
   ETSI_EN_319_411_2_V2_6_1 -.->|references| IETF_RFC_6960
   ETSI_EN_319_412_2_V2_4_1 -.->|references| IETF_RFC_6960
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_6960
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_6960
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_RFC_6960
   ETSI_TS_119_511_V1_1_1 -.->|references| IETF_RFC_6960
@@ -12894,7 +12799,6 @@ flowchart LR
   IETF_RFC_8414 -.->|references| IETF_RFC_7009
   IETF_RFC_8705 -.->|references| IETF_RFC_7009
   IETF_RFC_8414 -.->|references| IETF_RFC_7033
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_7049
   IETF_RFC_8152 -.->|references| IETF_RFC_7049
   IETF_RFC_8392 -.->|references| IETF_RFC_7049
   IETF_RFC_8428 -.->|references| IETF_RFC_7049
@@ -13080,9 +12984,7 @@ flowchart LR
   legal_2026_1731 -->|cites| IETF_RFC_7515
   legal_2026_248 -->|cites| IETF_RFC_7515
   ARF_TS02_V1_0_1 -.->|references| IETF_RFC_7515
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_7515
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_7515
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| IETF_RFC_7515
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_RFC_7515
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_RFC_7515
   ETSI_TS_119_472_2_V1_2_1 -.->|references| IETF_RFC_7515
@@ -13107,7 +13009,6 @@ flowchart LR
   IETF_SD_JWT_VC -.->|references| IETF_RFC_7515
   IETF_SD_JWT -.->|references| IETF_RFC_7515
   ARF_TS10_V1_2 -.->|references| IETF_RFC_7516
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_7516
   ETSI_TS_119_472_2_V1_2_1 -.->|references| IETF_RFC_7516
   IETF_RFC_7515 -.->|references| IETF_RFC_7516
   IETF_RFC_7517 -.->|references| IETF_RFC_7516
@@ -13142,7 +13043,6 @@ flowchart LR
   IETF_SD_JWT -.->|references| IETF_RFC_7517
   ARF_TS10_V1_2 -.->|references| IETF_RFC_7518
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_7518
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| IETF_RFC_7518
   IETF_RFC_7515 -.->|references| IETF_RFC_7518
   IETF_RFC_7516 -.->|references| IETF_RFC_7518
   IETF_RFC_7517 -.->|references| IETF_RFC_7518
@@ -13160,9 +13060,7 @@ flowchart LR
   legal_2026_1731 -->|cites| IETF_RFC_7519
   ARF_TS03_V1_5_2 -.->|references| IETF_RFC_7519
   ARF_TS12_V1_0_1 -.->|references| IETF_RFC_7519
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_7519
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_7519
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| IETF_RFC_7519
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_RFC_7519
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_RFC_7519
   ETSI_TS_119_472_3_V1_1_1 -.->|references| IETF_RFC_7519
@@ -13193,7 +13091,6 @@ flowchart LR
   IETF_RFC_7522 -.->|references| IETF_RFC_7521
   IETF_RFC_7523 -.->|references| IETF_RFC_7521
   IETF_RFC_9700 -.->|references| IETF_RFC_7521
-  ETSI_EN_319_522_3_V1_2_1 -.->|references| IETF_RFC_7522
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_RFC_7522
   IETF_RFC_7521 -.->|references| IETF_RFC_7522
   IETF_RFC_7523 -.->|references| IETF_RFC_7522
@@ -13489,7 +13386,6 @@ flowchart LR
   IETF_RFC_8428 -.->|references| IETF_RFC_8141
   IETF_RFC_9101 -.->|references| IETF_RFC_8141
   IETF_RFC_9562 -.->|references| IETF_RFC_8141
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_8152
   ETSI_TS_119_472_2_V1_2_1 -.->|references| IETF_RFC_8152
   IETF_RFC_8392 -.->|references| IETF_RFC_8152
   IETF_RFC_8610 -.->|references| IETF_RFC_8152
@@ -13600,12 +13496,10 @@ flowchart LR
   IETF_RFC_850 -.->|references| IETF_RFC_822
   IETF_RFC_8551 -.->|references| IETF_RFC_822
   IETF_RFC_9052 -.->|references| IETF_RFC_8230
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_8235
   IETF_RFC_9110 -.->|references| IETF_RFC_8246
   IETF_RFC_9126 -.->|references| IETF_RFC_8252
   IETF_RFC_9700 -.->|references| IETF_RFC_8252
   ARF_TS10_V1_2 -.->|references| IETF_RFC_8259
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_8259
   ETSI_TS_119_182_1_V1_2_1 -.->|references| IETF_RFC_8259
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_RFC_8259
   ETSI_TS_119_478_V1_1_1 -.->|references| IETF_RFC_8259
@@ -13626,7 +13520,6 @@ flowchart LR
   IETF_RFC_9457 -.->|references| IETF_RFC_8259
   IETF_RFC_9535 -.->|references| IETF_RFC_8259
   W3C_vc_data_model_V1_1 -.->|references| IETF_RFC_8259
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| IETF_RFC_8288
   IETF_RFC_8336 -.->|references| IETF_RFC_8288
   IETF_RFC_8613 -.->|references| IETF_RFC_8288
   IETF_RFC_8820 -.->|references| IETF_RFC_8288
@@ -13663,7 +13556,6 @@ flowchart LR
   IETF_RFC_9147 -.->|references| IETF_RFC_8439
   IETF_RFC_9113 -.->|references| IETF_RFC_8441
   IETF_RFC_9147 -.->|references| IETF_RFC_8445
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| IETF_RFC_8446
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_RFC_8446
   ETSI_TS_119_495_V1_7_1 -.->|references| IETF_RFC_8446
   IETF_RFC_8471 -.->|references| IETF_RFC_8446
@@ -13703,7 +13595,6 @@ flowchart LR
   IETF_RFC_9360 -.->|references| IETF_RFC_8551
   IETF_RFC_9608 -.->|references| IETF_RFC_8555
   legal_2026_1731 -->|cites| IETF_RFC_8610
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_8610
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_RFC_8610
   ETSI_TS_119_478_V1_1_1 -.->|references| IETF_RFC_8610
   IETF_RFC_8613 -.->|references| IETF_RFC_8610
@@ -13809,7 +13700,6 @@ flowchart LR
   IETF_RFC_9700 -.->|references| IETF_RFC_9126
   IETF_RFC_9147 -.->|references| IETF_RFC_9146
   IETF_RFC_9360 -.->|references| IETF_RFC_9147
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_RFC_9162
   ETSI_TS_119_411_8_V1_1_1 -.->|references| IETF_RFC_9162
   IETF_RFC_9458 -.->|references| IETF_RFC_9180
   IETF_RFC_9114 -.->|references| IETF_RFC_9204
@@ -13877,7 +13767,6 @@ flowchart LR
   ARF_TS12_V1_0_1 -.->|references| IETF_SD_JWT
   ARF_TS13_V1_0_1 -.->|references| IETF_SD_JWT
   ARF_TS14_V1_0 -.->|references| IETF_SD_JWT
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_SD_JWT
   ETSI_TS_119_471_V1_1_1 -.->|references| IETF_SD_JWT
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_SD_JWT
   ETSI_TS_119_472_2_V1_2_1 -.->|references| IETF_SD_JWT
@@ -13894,7 +13783,6 @@ flowchart LR
   ARF_TS12_V1_0_1 -.->|references| IETF_SD_JWT_VC
   ARF_TS13_V1_0_1 -.->|references| IETF_SD_JWT_VC
   ARF_TS14_V1_0 -.->|references| IETF_SD_JWT_VC
-  ETSI_TR_119_476_V1_2_1 -.->|references| IETF_SD_JWT_VC
   ETSI_TS_119_432_V1_3_1 -.->|references| IETF_SD_JWT_VC
   ETSI_TS_119_471_V1_1_1 -.->|references| IETF_SD_JWT_VC
   ETSI_TS_119_472_1_V1_2_1 -.->|references| IETF_SD_JWT_VC
@@ -13989,13 +13877,10 @@ flowchart LR
   ARF_TS13_V1_0_1 -.->|references| ISO_IEC_ISO_18013_5
   ARF_TS14_V1_0 -.->|references| ISO_IEC_ISO_18013_5
   ETSI_TS_119_472_1_V1_2_1 -.->|references| ISO_IEC_ISO_18013_5
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_18013_7
   IETF_RFC_8017 -.->|references| ISO_IEC_ISO_18033
   ARF_TS11_V1_0_1 -.->|references| ISO_IEC_ISO_18045
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_18370_2_V2016
   ETSI_EN_319_411_1_V1_5_1 -.->|references| ISO_IEC_ISO_19005
   legal_2024_2977 -->|cites| ISO_IEC_ISO_19794_5
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_20008_2
   ARF_TS12_V1_0_1 -.->|references| ISO_IEC_ISO_20022
   IETF_RFC_5141 -.->|references| ISO_IEC_ISO_20022
   IETF_RFC_1945 -.->|references| ISO_IEC_ISO_2022
@@ -14248,7 +14133,6 @@ flowchart LR
   ARF_TS09_V1_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   ARF_TS10_V1_2 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   ARF_TS13_V1_0_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   ETSI_TS_119_412_6_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   ETSI_TS_119_471_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   ETSI_TS_119_472_1_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
@@ -14256,14 +14140,10 @@ flowchart LR
   ETSI_TS_119_478_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   IETF_SD_JWT -.->|references| ISO_IEC_ISO_IEC_18013_5_V2021
   legal_2026_1731 -->|cites| ISO_IEC_ISO_IEC_18013_7_V2025
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18013_7_V2025
   ETSI_TS_119_431_1_V1_3_1 -.->|references| ISO_IEC_ISO_IEC_18014_2
   IETF_RFC_3447 -.->|references| ISO_IEC_ISO_IEC_18033_2_V2010
   IETF_RFC_6931 -.->|references| ISO_IEC_ISO_IEC_18033_2_V2010
   ARF_TS11_V1_0_1 -.->|references| ISO_IEC_ISO_IEC_18045_V2022
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18370
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18370_1_V2016
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_18370_2_V2016
   ETSI_EN_319_403_1_V2_3_1 -.->|references| ISO_IEC_ISO_IEC_19011_V2011
   IETF_RFC_7991 -.->|references| ISO_IEC_ISO_IEC_19757_2_V2008
   IETF_RFC_8428 -.->|references| ISO_IEC_ISO_IEC_19757_2_V2008
@@ -14279,11 +14159,7 @@ flowchart LR
   ETSI_TS_119_461_V2_1_1 -.->|references| ISO_IEC_ISO_IEC_19795_1
   ETSI_TS_119_461_V2_1_1 -.->|references| ISO_IEC_ISO_IEC_19989_1
   ETSI_TS_119_461_V2_1_1 -.->|references| ISO_IEC_ISO_IEC_19989_3
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_20008
   ARF_TS14_V1_0 -.->|references| ISO_IEC_ISO_IEC_20008_1_V2013
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_20008_1_V2013
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_20008_2
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_20008_3
   ETSI_TS_119_461_V2_1_1 -.->|references| ISO_IEC_ISO_IEC_20059
   ETSI_TS_119_602_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_2022_V1994
   ETSI_TS_119_612_V2_4_1 -.->|references| ISO_IEC_ISO_IEC_2022_V1994
@@ -14295,24 +14171,19 @@ flowchart LR
   IETF_RFC_9535 -.->|references| ISO_IEC_ISO_IEC_22537_V2006
   ETSI_TS_119_472_1_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_23220_2
   ETSI_TS_119_478_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_23220_2
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_23220_3
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_23220_4
   ETSI_TS_119_101_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_27000
   legal_2024_2981 -->|cites| ISO_IEC_ISO_IEC_27001_V2022
   legal_2025_1568 -->|cites| ISO_IEC_ISO_IEC_27001_V2022
   ETSI_EN_319_401_V3_2_1 -.->|references| ISO_IEC_ISO_IEC_27001_V2022
   ETSI_EN_319_403_1_V2_3_1 -.->|references| ISO_IEC_ISO_IEC_27001_V2022
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_27001_V2022
   ETSI_TS_119_101_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_27001_V2022
   ETSI_TS_119_478_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_27001_V2022
   ETSI_EN_319_401_V3_2_1 -.->|references| ISO_IEC_ISO_IEC_27002_V2022
   ETSI_EN_319_403_1_V2_3_1 -.->|references| ISO_IEC_ISO_IEC_27002_V2022
   ETSI_EN_319_411_1_V1_5_1 -.->|references| ISO_IEC_ISO_IEC_27002_V2022
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_27002_V2022
   ETSI_TS_119_101_V1_1_1 -.->|references| ISO_IEC_ISO_IEC_27002_V2022
   ETSI_EN_319_401_V3_2_1 -.->|references| ISO_IEC_ISO_IEC_27005_V2022
   ETSI_EN_319_403_1_V2_3_1 -.->|references| ISO_IEC_ISO_IEC_27006
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_27565
   ETSI_EN_319_401_V3_2_1 -.->|references| ISO_IEC_ISO_IEC_27701_V2019
   ARF_TS02_V1_0_1 -.->|references| ISO_IEC_ISO_IEC_29100_V2011
   ETSI_EN_319_132_1_V1_3_1 -.->|references| ISO_IEC_ISO_IEC_29500_2_V2021
@@ -14443,7 +14314,6 @@ flowchart LR
   IETF_RFC_4949 -.->|references| ISO_IEC_ISO_IEC_9594_8_V2020
   IETF_RFC_5280 -.->|references| ISO_IEC_ISO_IEC_9594_8_V2020
   IETF_RFC_8017 -.->|references| ISO_IEC_ISO_IEC_9594_8_V2020
-  ETSI_TR_119_476_V1_2_1 -.->|references| ISO_IEC_ISO_IEC_9796
   IETF_RFC_3447 -.->|references| ISO_IEC_ISO_IEC_9796_1
   IETF_RFC_8017 -.->|references| ISO_IEC_ISO_IEC_9796_1
   IETF_RFC_3447 -.->|references| ISO_IEC_ISO_IEC_9796_2_V2010
@@ -14550,7 +14420,6 @@ flowchart LR
   IETF_RFC_9562 -.->|references| ITU_T_ITU_T_X_667
   ETSI_EN_319_122_1_V1_3_1 -.->|references| ITU_T_ITU_T_X_680
   ETSI_EN_319_412_5_V2_6_0 -.->|references| ITU_T_ITU_T_X_680
-  ETSI_TS_119_411_5_V2_1_1 -.->|references| ITU_T_ITU_T_X_680
   ETSI_TS_119_472_1_V1_2_1 -.->|references| ITU_T_ITU_T_X_680
   ETSI_TS_119_495_V1_7_1 -.->|references| ITU_T_ITU_T_X_680
   IETF_RFC_3039 -.->|references| ITU_T_ITU_T_X_680
@@ -14602,7 +14471,6 @@ flowchart LR
   ARF_TS11_V1_0_1 -.->|references| OpenID_OpenID_Federation_V1_0
   legal_2026_1731 -->|cites| OpenID_OpenID4VC_HAIP_V1_0
   ARF_TS12_V1_0_1 -.->|references| OpenID_OpenID4VC_HAIP_V1_0
-  ETSI_TR_119_476_V1_2_1 -.->|references| OpenID_OpenID4VC_HAIP_V1_0
   ETSI_TS_119_472_2_V1_2_1 -.->|references| OpenID_OpenID4VC_HAIP_V1_0
   ETSI_TS_119_472_3_V1_1_1 -.->|references| OpenID_OpenID4VC_HAIP_V1_0
   legal_2026_1731 -->|cites| OpenID_OpenID4VCI_V1_0
@@ -14613,7 +14481,6 @@ flowchart LR
   ARF_TS11_V1_0_1 -.->|references| OpenID_OpenID4VCI_V1_0
   ARF_TS12_V1_0_1 -.->|references| OpenID_OpenID4VCI_V1_0
   ARF_TS14_V1_0 -.->|references| OpenID_OpenID4VCI_V1_0
-  ETSI_TR_119_476_V1_2_1 -.->|references| OpenID_OpenID4VCI_V1_0
   ETSI_TS_119_432_V1_3_1 -.->|references| OpenID_OpenID4VCI_V1_0
   ETSI_TS_119_471_V1_1_1 -.->|references| OpenID_OpenID4VCI_V1_0
   ETSI_TS_119_472_3_V1_1_1 -.->|references| OpenID_OpenID4VCI_V1_0
@@ -14626,7 +14493,6 @@ flowchart LR
   ARF_TS12_V1_0_1 -.->|references| OpenID_OpenID4VP_V1_0
   ARF_TS13_V1_0_1 -.->|references| OpenID_OpenID4VP_V1_0
   ARF_TS14_V1_0 -.->|references| OpenID_OpenID4VP_V1_0
-  ETSI_TR_119_476_V1_2_1 -.->|references| OpenID_OpenID4VP_V1_0
   ETSI_TS_119_432_V1_3_1 -.->|references| OpenID_OpenID4VP_V1_0
   ETSI_TS_119_472_2_V1_2_1 -.->|references| OpenID_OpenID4VP_V1_0
   ETSI_TS_119_472_3_V1_1_1 -.->|references| OpenID_OpenID4VP_V1_0
