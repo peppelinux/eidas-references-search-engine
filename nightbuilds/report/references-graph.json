@@ -296,6 +296,12 @@
       "to": "ETSI EN 319403-1 V2.3.1"
     },
     {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+      "to": "ETSI TR 119 411-5 V2.1.1"
+    },
+    {
       "from": "ARF TS04 V1.0.1",
       "kind": "references",
       "source": "ARF/TS04-V1.0.1/TS04-V1.0.1.md",
@@ -9836,6 +9842,12 @@
       "to": "IETF RFC 3061"
     },
     {
+      "from": "ETSI EN 319 522-3 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+      "to": "IETF RFC 3061"
+    },
+    {
       "from": "ETSI TS 119 102-2 V1.4.1",
       "kind": "references",
       "source": "ETSI/TS-119-102-2-V1.4.1/TS-119-102-2-V1.4.1.pdf",
@@ -15128,6 +15140,12 @@
       "to": "IETF RFC 5035"
     },
     {
+      "from": "ETSI EN 319 522-3 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+      "to": "IETF RFC 5035"
+    },
+    {
       "from": "ETSI TS 119 102-2 V1.4.1",
       "kind": "references",
       "source": "ETSI/TS-119-102-2-V1.4.1/TS-119-102-2-V1.4.1.pdf",
@@ -16130,6 +16148,12 @@
       "to": "IETF RFC 5280"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 5280"
+    },
+    {
       "from": "ETSI TS 119 182-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
@@ -16400,6 +16424,12 @@
       "to": "IETF RFC 5322"
     },
     {
+      "from": "ETSI EN 319 522-3 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+      "to": "IETF RFC 5322"
+    },
+    {
       "from": "ETSI TS 119 475 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-475-V1.2.1/TS-119-475-V1.2.1.pdf",
@@ -16574,6 +16604,12 @@
       "to": "IETF RFC 5646"
     },
     {
+      "from": "ETSI EN 319 522-3 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+      "to": "IETF RFC 5646"
+    },
+    {
       "from": "ETSI TS 119 472-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-472-1-V1.2.1/TS-119-472-1-V1.2.1.pdf",
@@ -16679,6 +16715,12 @@
       "from": "ETSI EN 319 142-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/EN-319-142-1-V1.2.1/EN-319-142-1-V1.2.1.pdf",
+      "to": "IETF RFC 5652"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "IETF RFC 5652"
     },
     {
@@ -17342,6 +17384,12 @@
       "to": "IETF RFC 5755"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 5755"
+    },
+    {
       "from": "ETSI TS 119 412-6 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-412-6-V1.2.1/TS-119-412-6-V1.2.1.pdf",
@@ -17862,6 +17910,12 @@
       "kind": "references",
       "source": "IETF/RFC-6365/RFC-6365.txt",
       "to": "IETF RFC 6055"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 6066"
     },
     {
       "from": "IETF RFC 6125",
@@ -18710,6 +18764,12 @@
       "to": "IETF RFC 6733"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 6749"
+    },
+    {
       "from": "ETSI TS 119 432 V1.3.1",
       "kind": "references",
       "source": "ETSI/TS-119-432-V1.3.1/TS-119-432-V1.3.1.pdf",
@@ -18960,6 +19020,12 @@
       "kind": "references",
       "source": "IETF/RFC-713/RFC-713.txt",
       "to": "IETF RFC 680"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 6818"
     },
     {
       "from": "ETSI TS 119 478 V1.1.1",
@@ -19316,6 +19382,12 @@
       "to": "IETF RFC 6960"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 6960"
+    },
+    {
       "from": "ETSI TS 119 182-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
@@ -19494,6 +19566,12 @@
       "kind": "references",
       "source": "IETF/RFC-8414/RFC-8414.txt",
       "to": "IETF RFC 7033"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 7049"
     },
     {
       "from": "IETF RFC 8152",
@@ -20606,9 +20684,21 @@
       "to": "IETF RFC 7515"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 7515"
+    },
+    {
       "from": "ETSI TS 119 182-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
+      "to": "IETF RFC 7515"
+    },
+    {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
       "to": "IETF RFC 7515"
     },
     {
@@ -20753,6 +20843,12 @@
       "from": "ARF TS10 V1.2",
       "kind": "references",
       "source": "ARF/TS10-V1.2/TS10-V1.2.md",
+      "to": "IETF RFC 7516"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "IETF RFC 7516"
     },
     {
@@ -20960,6 +21056,12 @@
       "to": "IETF RFC 7518"
     },
     {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+      "to": "IETF RFC 7518"
+    },
+    {
       "from": "IETF RFC 7515",
       "kind": "references",
       "source": "IETF/RFC-7515/RFC-7515.txt",
@@ -21062,9 +21164,21 @@
       "to": "IETF RFC 7519"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 7519"
+    },
+    {
       "from": "ETSI TS 119 182-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
+      "to": "IETF RFC 7519"
+    },
+    {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
       "to": "IETF RFC 7519"
     },
     {
@@ -21246,6 +21360,12 @@
       "kind": "references",
       "source": "IETF/RFC-9700/RFC-9700.txt",
       "to": "IETF RFC 7521"
+    },
+    {
+      "from": "ETSI EN 319 522-3 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+      "to": "IETF RFC 7522"
     },
     {
       "from": "ETSI TS 119 432 V1.3.1",
@@ -23018,6 +23138,12 @@
       "to": "IETF RFC 8141"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 8152"
+    },
+    {
       "from": "ETSI TS 119 472-2 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-472-2-V1.2.1/TS-119-472-2-V1.2.1.pdf",
@@ -23678,6 +23804,12 @@
       "to": "IETF RFC 8230"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 8235"
+    },
+    {
       "from": "IETF RFC 9110",
       "kind": "references",
       "source": "IETF/RFC-9110/RFC-9110.txt",
@@ -23699,6 +23831,12 @@
       "from": "ARF TS10 V1.2",
       "kind": "references",
       "source": "ARF/TS10-V1.2/TS10-V1.2.md",
+      "to": "IETF RFC 8259"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "IETF RFC 8259"
     },
     {
@@ -23820,6 +23958,12 @@
       "kind": "references",
       "source": "W3C/vc-data-model-V1.1/vc-data-model-V1.1.html",
       "to": "IETF RFC 8259"
+    },
+    {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+      "to": "IETF RFC 8288"
     },
     {
       "from": "IETF RFC 8336",
@@ -24036,6 +24180,12 @@
       "kind": "references",
       "source": "IETF/RFC-9147/RFC-9147.txt",
       "to": "IETF RFC 8445"
+    },
+    {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+      "to": "IETF RFC 8446"
     },
     {
       "from": "ETSI TS 119 432 V1.3.1",
@@ -24269,6 +24419,12 @@
       "from": "legal:2026-1731",
       "kind": "cites",
       "source": "implementing-acts/2026-1731/2026-1731.md",
+      "to": "IETF RFC 8610"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "IETF RFC 8610"
     },
     {
@@ -24902,6 +25058,12 @@
       "to": "IETF RFC 9147"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF RFC 9162"
+    },
+    {
       "from": "ETSI TS 119 411-8 V1.1.1",
       "kind": "references",
       "source": "ETSI/TS-119-411-8-V1.1.1/TS-119-411-8-V1.1.1.pdf",
@@ -25304,6 +25466,12 @@
       "to": "IETF SD-JWT"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "IETF SD-JWT"
+    },
+    {
       "from": "ETSI TS 119 471 V1.1.1",
       "kind": "references",
       "source": "ETSI/TS-119-471-V1.1.1/TS-119-471-V1.1.1.pdf",
@@ -25397,6 +25565,12 @@
       "from": "ARF TS14 V1.0",
       "kind": "references",
       "source": "ARF/TS14-V1.0/TS14-V1.0.md",
+      "to": "IETF SD-JWT VC"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "IETF SD-JWT VC"
     },
     {
@@ -25964,6 +26138,12 @@
       "to": "ISO-IEC ISO 18013-5"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO 18013-7"
+    },
+    {
       "from": "IETF RFC 8017",
       "kind": "references",
       "source": "IETF/RFC-8017/RFC-8017.txt",
@@ -25976,6 +26156,12 @@
       "to": "ISO-IEC ISO 18045"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO 18370-2 V2016"
+    },
+    {
       "from": "ETSI EN 319 411-1 V1.5.1",
       "kind": "references",
       "source": "ETSI/EN-319-411-1-V1.5.1/EN-319-411-1-V1.5.1.pdf",
@@ -25986,6 +26172,12 @@
       "kind": "cites",
       "source": "implementing-acts/2024-2977/2024-2977.md",
       "to": "ISO-IEC ISO 19794-5"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO 20008-2"
     },
     {
       "from": "ARF TS12 V1.0.1",
@@ -27500,6 +27692,12 @@
       "to": "ISO-IEC ISO/IEC 18013-5 V2021"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 18013-5 V2021"
+    },
+    {
       "from": "ETSI TS 119 412-6 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-412-6-V1.2.1/TS-119-412-6-V1.2.1.pdf",
@@ -27542,6 +27740,12 @@
       "to": "ISO-IEC ISO/IEC 18013-7 V2025"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 18013-7 V2025"
+    },
+    {
       "from": "ETSI TS 119 431-1 V1.3.1",
       "kind": "references",
       "source": "ETSI/TS-119-431-1-V1.3.1/TS-119-431-1-V1.3.1.pdf",
@@ -27564,6 +27768,24 @@
       "kind": "references",
       "source": "ARF/TS11-V1.0.1/TS11-V1.0.1.md",
       "to": "ISO-IEC ISO/IEC 18045 V2022"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 18370"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 18370-1 V2016"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 18370-2 V2016"
     },
     {
       "from": "ETSI EN 319 403-1 V2.3.1",
@@ -27656,10 +27878,34 @@
       "to": "ISO-IEC ISO/IEC 19989-3"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 20008"
+    },
+    {
       "from": "ARF TS14 V1.0",
       "kind": "references",
       "source": "ARF/TS14-V1.0/TS14-V1.0.md",
       "to": "ISO-IEC ISO/IEC 20008-1 V2013"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 20008-1 V2013"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 20008-2"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 20008-3"
     },
     {
       "from": "ETSI TS 119 461 V2.1.1",
@@ -27728,6 +27974,18 @@
       "to": "ISO-IEC ISO/IEC 23220-2"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 23220-3"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 23220-4"
+    },
+    {
       "from": "ETSI TS 119 101 V1.1.1",
       "kind": "references",
       "source": "ETSI/TS-119-101-V1.1.1/TS-119-101-V1.1.1.pdf",
@@ -27755,6 +28013,12 @@
       "from": "ETSI EN 319 403-1 V2.3.1",
       "kind": "references",
       "source": "ETSI/EN-319-403-1-V2.3.1/EN-319-403-1-V2.3.1.pdf",
+      "to": "ISO-IEC ISO/IEC 27001 V2022"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "ISO-IEC ISO/IEC 27001 V2022"
     },
     {
@@ -27788,6 +28052,12 @@
       "to": "ISO-IEC ISO/IEC 27002 V2022"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 27002 V2022"
+    },
+    {
       "from": "ETSI TS 119 101 V1.1.1",
       "kind": "references",
       "source": "ETSI/TS-119-101-V1.1.1/TS-119-101-V1.1.1.pdf",
@@ -27804,6 +28074,12 @@
       "kind": "references",
       "source": "ETSI/EN-319-403-1-V2.3.1/EN-319-403-1-V2.3.1.pdf",
       "to": "ISO-IEC ISO/IEC 27006"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 27565"
     },
     {
       "from": "ETSI EN 319 401 V3.2.1",
@@ -28586,6 +28862,12 @@
       "to": "ISO-IEC ISO/IEC 9594-8 V2020"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "ISO-IEC ISO/IEC 9796"
+    },
+    {
       "from": "IETF RFC 3447",
       "kind": "references",
       "source": "IETF/RFC-3447/RFC-3447.txt",
@@ -29222,6 +29504,12 @@
       "to": "ITU-T ITU-T X.680"
     },
     {
+      "from": "ETSI TS 119 411-5 V2.1.1",
+      "kind": "references",
+      "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+      "to": "ITU-T ITU-T X.680"
+    },
+    {
       "from": "ETSI TS 119 472-1 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-472-1-V1.2.1/TS-119-472-1-V1.2.1.pdf",
@@ -29528,6 +29816,12 @@
       "to": "OpenID OpenID4VC-HAIP V1.0"
     },
     {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+      "to": "OpenID OpenID4VC-HAIP V1.0"
+    },
+    {
       "from": "ETSI TS 119 472-2 V1.2.1",
       "kind": "references",
       "source": "ETSI/TS-119-472-2-V1.2.1/TS-119-472-2-V1.2.1.pdf",
@@ -29585,6 +29879,12 @@
       "from": "ARF TS14 V1.0",
       "kind": "references",
       "source": "ARF/TS14-V1.0/TS14-V1.0.md",
+      "to": "OpenID OpenID4VCI V1.0"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "OpenID OpenID4VCI V1.0"
     },
     {
@@ -29657,6 +29957,12 @@
       "from": "ARF TS14 V1.0",
       "kind": "references",
       "source": "ARF/TS14-V1.0/TS14-V1.0.md",
+      "to": "OpenID OpenID4VP V1.0"
+    },
+    {
+      "from": "ETSI TR 119 476 V1.2.1",
+      "kind": "references",
+      "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
       "to": "OpenID OpenID4VP V1.0"
     },
     {
@@ -29828,7 +30134,7 @@
       "to": "ARF EC technical specifications (TS01\u2013TS14) V3.0.0"
     }
   ],
-  "generated_at": "2026-12-16T19:31:15.954311+00:00",
+  "generated_at": "2026-12-17T15:51:44.785608+00:00",
   "nodes": [
     {
       "body": "ARF",
@@ -32540,7 +32846,12 @@
         "https://www.etsi.org/deliver/etsi_en/319500_319599/31952203/01.02.01_60/en_31952203v010201p.pdf",
         "https://www.etsi.org/deliver/etsi_en/319500_319599/31952203/01.02.01_20/en_31952203v010201a.pdf"
       ],
-      "files": {},
+      "files": {
+        "pdf": {
+          "path": "standards/ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+          "sha256": "cffb726b5d9b6adf73cc8ca6df9028c25a0772894dbb5afdc12b561758ce9301"
+        }
+      },
       "folder": "ETSI/EN-319-522-3-V1.2.1",
       "id": "ETSI EN 319 522-3 V1.2.1",
       "parent_legal_regulations": [
@@ -32556,18 +32867,34 @@
       ],
       "parent_specifications": [],
       "purpose": null,
-      "scope_keywords": [],
-      "search_text": "ETSI EN 319 522-3 1.2.1 319-series cited-by-eu-law implementing-regulation trust-services unavailable 2025-1944 Qualified electronic registered delivery services 32025R1944",
-      "status": "unavailable",
-      "summary": null,
+      "scope_keywords": [
+        "e-delivery services",
+        "registered e-delivery services",
+        "registered electronic mail",
+        "319",
+        "522-3",
+        "authorization",
+        "delivery",
+        "http",
+        "https",
+        "key",
+        "qualified",
+        "registered",
+        "signature",
+        "signatures",
+        "subject"
+      ],
+      "search_text": "ETSI EN 319 522-3 1.2.1 ETSI EN 319 522-3 Covers: e-delivery services, registered e-delivery services, registered electronic mail. e-delivery services registered e-delivery services registered electronic mail 319 522-3 authorization delivery http https key qualified registered signature signatures subject 319-series cited-by-eu-law implementing-regulation trust-services unchanged 2025-1944 Qualified electronic registered delivery services 32025R1944",
+      "status": "unchanged",
+      "summary": "Covers: e-delivery services, registered e-delivery services, registered electronic mail.",
       "tags": [
         "319-series",
         "cited-by-eu-law",
         "implementing-regulation",
         "trust-services",
-        "unavailable"
+        "unchanged"
       ],
-      "title": null,
+      "title": "ETSI EN 319 522-3",
       "type": "specification",
       "version": "1.2.1"
     },
@@ -32651,13 +32978,113 @@
     },
     {
       "body": "ETSI",
+      "designation": "TR 119 411-5",
+      "download_url": "https://www.etsi.org/deliver/etsi_tr/119400_119499/11941105/02.01.01_60/tr_11941105v020101p.pdf",
+      "download_urls": [
+        "https://www.etsi.org/deliver/etsi_tr/119400_119499/11941105/02.01.01_60/tr_11941105v020101p.pdf",
+        "https://www.etsi.org/deliver/etsi_tr/119400_119499/11941105/02.01.01_20/tr_11941105v020101a.pdf"
+      ],
+      "files": {},
+      "folder": "ETSI/TR-119-411-5-V2.1.1",
+      "id": "ETSI TR 119 411-5 V2.1.1",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ETSI TR 119 411-5 2.1.1 119-series nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "119-series",
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": "2.1.1"
+    },
+    {
+      "body": "ETSI",
+      "designation": "TS 119 411-5",
+      "download_url": "https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_60/ts_11941105v020101p.pdf",
+      "download_urls": [
+        "https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_60/ts_11941105v020101p.pdf",
+        "https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_20/ts_11941105v020101a.pdf"
+      ],
+      "files": {
+        "pdf": {
+          "path": "standards/ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "sha256": "8394c2de60f811faa7d98d4b84603d9de74445a43355efa0041158dbb8a8f344"
+        }
+      },
+      "folder": "ETSI/TS-119-411-5-V2.1.1",
+      "id": "ETSI TS 119 411-5 V2.1.1",
+      "parent_legal_regulations": [
+        {
+          "celex": "32025R2527",
+          "eli": "https://data.europa.eu/eli/reg_impl/2025/2527/oj/eng",
+          "id": "2025-2527",
+          "kind": "implementing_regulation",
+          "section": "implementing-acts",
+          "source": "implementing-acts/2025-2527/2025-2527.md",
+          "title": "Qualified certificates for website authentication"
+        }
+      ],
+      "parent_specifications": [],
+      "purpose": null,
+      "scope_keywords": [
+        "cyber security",
+        "electronic signature",
+        "extended validation certificate",
+        "internet",
+        "public key",
+        "security",
+        "trust services",
+        "119",
+        "411-5",
+        "authentication",
+        "authorization",
+        "certificate",
+        "certificates",
+        "key",
+        "policy",
+        "presentation"
+      ],
+      "search_text": "ETSI TS 119 411-5 2.1.1 ETSI TS 119 411-5 Covers: cyber security, electronic signature, extended validation certificate, internet, public key, security, trust services. cyber security electronic signature extended validation certificate internet public key security trust services 119 411-5 authentication authorization certificate certificates key policy presentation 119-series cited-by-eu-law implementing-regulation unchanged 2025-2527 Qualified certificates for website authentication 32025R2527",
+      "status": "unchanged",
+      "summary": "Covers: cyber security, electronic signature, extended validation certificate, internet, public key, security, trust services.",
+      "tags": [
+        "119-series",
+        "cited-by-eu-law",
+        "implementing-regulation",
+        "unchanged"
+      ],
+      "title": "ETSI TS 119 411-5",
+      "type": "specification",
+      "version": "2.1.1"
+    },
+    {
+      "body": "ETSI",
       "designation": "TR 119 476",
       "download_url": "https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.02.01_60/tr_119476v010201p.pdf",
       "download_urls": [
         "https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.02.01_60/tr_119476v010201p.pdf",
         "https://www.etsi.org/deliver/etsi_tr/119400_119499/119476/01.02.01_20/tr_119476v010201a.pdf"
       ],
-      "files": {},
+      "files": {
+        "pdf": {
+          "path": "standards/ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "sha256": "83febff960cc925f879abfd51cf482ed78d2962682e064449e4978fb78e8e9ba"
+        }
+      },
       "folder": "ETSI/TR-119-476-V1.2.1",
       "id": "ETSI TR 119 476 V1.2.1",
       "parent_legal_regulations": [],
@@ -32671,16 +33098,33 @@
         }
       ],
       "purpose": null,
-      "scope_keywords": [],
-      "search_text": "ETSI TR 119 476 1.2.1 119-series nested-reference unavailable",
-      "status": "unavailable",
-      "summary": null,
+      "scope_keywords": [
+        "identity",
+        "trust services",
+        "119",
+        "476",
+        "attestation",
+        "attribute",
+        "attributes",
+        "authorization",
+        "http",
+        "https",
+        "key",
+        "presentation",
+        "signature",
+        "signatures",
+        "subject",
+        "trust"
+      ],
+      "search_text": "ETSI TR 119 476 1.2.1 ETSI TR 119 476 Covers: identity, trust services. identity trust services 119 476 attestation attribute attributes authorization http https key presentation signature signatures subject trust 119-series nested-reference unchanged",
+      "status": "unchanged",
+      "summary": "Covers: identity, trust services.",
       "tags": [
         "119-series",
         "nested-reference",
-        "unavailable"
+        "unchanged"
       ],
-      "title": null,
+      "title": "ETSI TR 119 476",
       "type": "specification",
       "version": "1.2.1"
     },
@@ -33415,44 +33859,6 @@
       "title": "ETSI TS 119 182-1",
       "type": "specification",
       "version": "1.2.1"
-    },
-    {
-      "body": "ETSI",
-      "designation": "TS 119 411-5",
-      "download_url": "https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_60/ts_11941105v020101p.pdf",
-      "download_urls": [
-        "https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_60/ts_11941105v020101p.pdf",
-        "https://www.etsi.org/deliver/etsi_ts/119400_119499/11941105/02.01.01_20/ts_11941105v020101a.pdf"
-      ],
-      "files": {},
-      "folder": "ETSI/TS-119-411-5-V2.1.1",
-      "id": "ETSI TS 119 411-5 V2.1.1",
-      "parent_legal_regulations": [
-        {
-          "celex": "32025R2527",
-          "eli": "https://data.europa.eu/eli/reg_impl/2025/2527/oj/eng",
-          "id": "2025-2527",
-          "kind": "implementing_regulation",
-          "section": "implementing-acts",
-          "source": "implementing-acts/2025-2527/2025-2527.md",
-          "title": "Qualified certificates for website authentication"
-        }
-      ],
-      "parent_specifications": [],
-      "purpose": null,
-      "scope_keywords": [],
-      "search_text": "ETSI TS 119 411-5 2.1.1 119-series cited-by-eu-law implementing-regulation unavailable 2025-2527 Qualified certificates for website authentication 32025R2527",
-      "status": "unavailable",
-      "summary": null,
-      "tags": [
-        "119-series",
-        "cited-by-eu-law",
-        "implementing-regulation",
-        "unavailable"
-      ],
-      "title": null,
-      "type": "specification",
-      "version": "2.1.1"
     },
     {
       "body": "ETSI",
@@ -34768,6 +35174,13 @@
       "parent_legal_regulations": [],
       "parent_specifications": [
         {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
           "body": "IETF",
           "designation": "RFC 8152",
           "folder": "IETF/RFC-8152",
@@ -34920,10 +35333,24 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 182-1",
           "folder": "ETSI/TS-119-182-1-V1.2.1",
           "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
           "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
         },
         {
           "body": "ETSI",
@@ -35376,6 +35803,13 @@
       "id": "IETF RFC 9162",
       "parent_legal_regulations": [],
       "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
         {
           "body": "ETSI",
           "designation": "TS 119 411-8",
@@ -36011,6 +36445,13 @@
       "id": "IETF RFC 8446",
       "parent_legal_regulations": [],
       "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
+        },
         {
           "body": "ETSI",
           "designation": "TS 119 432",
@@ -36707,6 +37148,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 182-1",
           "folder": "ETSI/TS-119-182-1-V1.2.1",
           "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
@@ -37298,6 +37746,13 @@
         }
       ],
       "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
         {
           "body": "ETSI",
           "designation": "TS 119 472-1",
@@ -39711,10 +40166,24 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 182-1",
           "folder": "ETSI/TS-119-182-1-V1.2.1",
           "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
           "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
         },
         {
           "body": "ETSI",
@@ -39934,6 +40403,13 @@
           "folder": "ARF/TS10-V1.2",
           "source": "ARF/TS10-V1.2/TS10-V1.2.md",
           "version": "1.2"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -40268,6 +40744,13 @@
           "folder": "ETSI/TS-119-182-1-V1.2.1",
           "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
           "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
         },
         {
           "body": "IETF",
@@ -41979,6 +42462,13 @@
           "designation": "EN 319 522-2",
           "folder": "ETSI/EN-319-522-2-V1.2.1",
           "source": "ETSI/EN-319-522-2-V1.2.1/EN-319-522-2-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "EN 319 522-3",
+          "folder": "ETSI/EN-319-522-3-V1.2.1",
+          "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
           "version": "1.2.1"
         },
         {
@@ -44289,6 +44779,13 @@
           "folder": "ETSI/EN-319-421-V1.3.1",
           "source": "ETSI/EN-319-421-V1.3.1/EN-319-421-V1.3.1.pdf",
           "version": "1.3.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -48822,6 +49319,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "EN 319 522-3",
+          "folder": "ETSI/EN-319-522-3-V1.2.1",
+          "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 102-2",
           "folder": "ETSI/TS-119-102-2-V1.4.1",
           "source": "ETSI/TS-119-102-2-V1.4.1/TS-119-102-2-V1.4.1.pdf",
@@ -53151,6 +53655,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 412-6",
           "folder": "ETSI/TS-119-412-6-V1.2.1",
           "source": "ETSI/TS-119-412-6-V1.2.1/TS-119-412-6-V1.2.1.pdf",
@@ -56322,6 +56833,13 @@
           "folder": "ARF/TS12-V1.0.1",
           "source": "ARF/TS12-V1.0.1/TS12-V1.0.1.md",
           "version": "1.0.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "EN 319 522-3",
+          "folder": "ETSI/EN-319-522-3-V1.2.1",
+          "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -61687,6 +62205,13 @@
       "parent_legal_regulations": [],
       "parent_specifications": [
         {
+          "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
+        },
+        {
           "body": "IETF",
           "designation": "RFC 8336",
           "folder": "IETF/RFC-8336",
@@ -62068,6 +62593,13 @@
           "folder": "ARF/TS14-V1.0",
           "source": "ARF/TS14-V1.0/TS14-V1.0.md",
           "version": "1.0"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -63114,6 +63646,13 @@
       "id": "IETF RFC 8152",
       "parent_legal_regulations": [],
       "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
         {
           "body": "ETSI",
           "designation": "TS 119 472-2",
@@ -65869,6 +66408,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "EN 319 522-3",
+          "folder": "ETSI/EN-319-522-3-V1.2.1",
+          "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 102-2",
           "folder": "ETSI/TS-119-102-2-V1.4.1",
           "source": "ETSI/TS-119-102-2-V1.4.1/TS-119-102-2-V1.4.1.pdf",
@@ -66020,6 +66566,13 @@
           "designation": "EN 319 142-1",
           "folder": "ETSI/EN-319-142-1-V1.2.1",
           "source": "ETSI/EN-319-142-1-V1.2.1/EN-319-142-1-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
           "version": "1.2.1"
         },
         {
@@ -66724,6 +67277,13 @@
       "parent_specifications": [
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 432",
           "folder": "ETSI/TS-119-432-V1.3.1",
           "source": "ETSI/TS-119-432-V1.3.1/TS-119-432-V1.3.1.pdf",
@@ -67170,6 +67730,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 182-1",
           "folder": "ETSI/TS-119-182-1-V1.2.1",
           "source": "ETSI/TS-119-182-1-V1.2.1/TS-119-182-1-V1.2.1.pdf",
@@ -67611,6 +68178,13 @@
       "id": "IETF RFC 7522",
       "parent_legal_regulations": [],
       "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "EN 319 522-3",
+          "folder": "ETSI/EN-319-522-3-V1.2.1",
+          "source": "ETSI/EN-319-522-3-V1.2.1/EN-319-522-3-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
         {
           "body": "ETSI",
           "designation": "TS 119 432",
@@ -69997,7 +70571,7 @@
       "files": {
         "html": {
           "path": "standards/IETF/SD-JWT-VC/SD-JWT-VC.html",
-          "sha256": "9d770aa3621b56e8a6959c52ea60c6c7b629c89fca37e037584e5cbe7f472b9d"
+          "sha256": "b105b958d34bf2045b472ae25ce028b2c9e67e12245652c1a15d6d60e7100f7f"
         }
       },
       "folder": "IETF/SD-JWT-VC",
@@ -70069,6 +70643,13 @@
           "folder": "ARF/TS14-V1.0",
           "source": "ARF/TS14-V1.0/TS14-V1.0.md",
           "version": "1.0"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -95405,6 +95986,13 @@
       "parent_legal_regulations": [],
       "parent_specifications": [
         {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
           "body": "IETF",
           "designation": "RFC 6125",
           "folder": "IETF/RFC-6125",
@@ -98106,6 +98694,62 @@
       "search_text": "IETF RFC 713 Request for Comments: 713 Jack Haverty (JFH@MIT-DMS)\nNIC #34739 Apr 1976\n\nI. ABSTRACT\n\nA mechanism is defined for use by message servers in\ntransferring data between hosts. The mechanism, called the\nMSDTP, is defined in terms of a model of the process as a\ntranslation between two sets of items, the abstract entities\nsuch as 'strings' and 'integers', and the formats used to\nrepresent such data as a byte stream.\n\nA proposed organization of a general data transfer\nmechanism is described, and the manner in which the MSDTP\nwould be used in that environment is presented.\n\n -1-\f\n\nII. REFERENCES\n\nBlack, Edward H., \"The DMS Message Composer\", MIT Project\nMAC, Programming Technology Division Document\nSYS.16.02.\n\nBurchfiel, Jerry D., Leavitt, Elsie M., Shapiro, Sonya and\nStrollo, Theodore R., compilers, \"Tenex Users' Guide\",\nBolt Beranek and Newman, Cambridge, Mass., May 1971,\nrevised January 1975, 713 holder presentation risk nested-reference unchanged",
       "status": "unchanged",
       "summary": "Request for Comments: 713 Jack Haverty (JFH@MIT-DMS)\nNIC #34739 Apr 1976\n\nI. ABSTRACT\n\nA mechanism is defined for use by message servers in\ntransferring data between hosts. The mechanism, called the\nMSDTP, is defined in terms of a model of the process as a\ntranslation between two sets of items, the abstract entities\nsuch as 'strings' and 'integers', and the formats used to\nrepresent such data as a byte stream.\n\nA proposed organization of a general data transfer\nmechanism is described, and the manner in which the MSDTP\nwould be used in that environment is presented.\n\n -1-\f\n\nII. REFERENCES\n\nBlack, Edward H., \"The DMS Message Composer\", MIT Project\nMAC, Programming Technology Division Document\nSYS.16.02.\n\nBurchfiel, Jerry D., Leavitt, Elsie M., Shapiro, Sonya and\nStrollo, Theodore R., compilers, \"Tenex Users' Guide\",\nBolt Beranek and Newman, Cambridge, Mass., May 1971,\nrevised January 1975,",
+      "tags": [
+        "nested-reference",
+        "unchanged"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "IETF",
+      "designation": "RFC 6818",
+      "download_url": "https://www.rfc-editor.org/rfc/rfc6818.txt",
+      "download_urls": [
+        "https://www.rfc-editor.org/rfc/rfc6818.txt",
+        "https://www.rfc-editor.org/rfc/rfc6818.pdf"
+      ],
+      "files": {
+        "txt": {
+          "path": "standards/IETF/RFC-6818/RFC-6818.txt",
+          "sha256": "e6bb52bd92138bb36cfd01202f22153d98318c6f7e3e5b15171374aec67a829f"
+        }
+      },
+      "folder": "IETF/RFC-6818",
+      "id": "IETF RFC 6818",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [
+        "6818",
+        "algorithm",
+        "certificate",
+        "certificates",
+        "crl",
+        "hash",
+        "http",
+        "key",
+        "license",
+        "path",
+        "policies",
+        "policy",
+        "profile",
+        "revocation",
+        "subject",
+        "trust"
+      ],
+      "search_text": "IETF RFC 6818 This document updates RFC 5280, the \"Internet X.509 Public Key\n Infrastructure Certificate and Certificate Revocation List (CRL)\n Profile\". This document changes the set of acceptable encoding\n methods for the explicitText field of the user notice policy\n qualifier and clarifies the rules for converting internationalized\n domain name labels to ASCII. This document also provides some\n clarifications on the use of self-signed certificates, trust anchors,\n and some updated security considerations.\n\nStatus of This Memo\n\n This is an Internet Standards Track document.\n\n This document is a product of the Internet Engineering Task Force\n (IETF). It represents the consensus of the IETF community. It has\n received public review and has been approved for publication by the\n Internet Engineering Steering Group (IESG). Further information on\n Internet Standards is available in Section 2 of RFC 5741.\n 6818 algorithm certificate certificates crl hash http key license path policies policy profile revocation subject trust nested-reference unchanged",
+      "status": "unchanged",
+      "summary": "This document updates RFC 5280, the \"Internet X.509 Public Key\n Infrastructure Certificate and Certificate Revocation List (CRL)\n Profile\". This document changes the set of acceptable encoding\n methods for the explicitText field of the user notice policy\n qualifier and clarifies the rules for converting internationalized\n domain name labels to ASCII. This document also provides some\n clarifications on the use of self-signed certificates, trust anchors,\n and some updated security considerations.\n\nStatus of This Memo\n\n This is an Internet Standards Track document.\n\n This document is a product of the Internet Engineering Task Force\n (IETF). It represents the consensus of the IETF community. It has\n received public review and has been approved for publication by the\n Internet Engineering Steering Group (IESG). Further information on\n Internet Standards is available in Section 2 of RFC 5741.\n",
       "tags": [
         "nested-reference",
         "unchanged"
@@ -104456,6 +105100,54 @@
     },
     {
       "body": "IETF",
+      "designation": "RFC 8235",
+      "download_url": "https://www.rfc-editor.org/rfc/rfc8235.txt",
+      "download_urls": [
+        "https://www.rfc-editor.org/rfc/rfc8235.txt",
+        "https://www.rfc-editor.org/rfc/rfc8235.pdf"
+      ],
+      "files": {
+        "txt": {
+          "path": "standards/IETF/RFC-8235/RFC-8235.txt",
+          "sha256": "c1f4937bfb9e830d4a56b08bb02857e23109aa33e4534a83968ff7edaf3a36db"
+        }
+      },
+      "folder": "IETF/RFC-8235",
+      "id": "IETF RFC 8235",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [
+        "8235",
+        "hash",
+        "http",
+        "identification",
+        "key",
+        "license",
+        "subject",
+        "trust"
+      ],
+      "search_text": "IETF RFC 8235 This document describes the Schnorr non-interactive zero-knowledge\n (NIZK) proof, a non-interactive variant of the three-pass Schnorr\n identification scheme. The Schnorr NIZK proof allows one to prove\n the knowledge of a discrete logarithm without leaking any information\n about its value. It can serve as a useful building block for many\n cryptographic protocols to ensure that participants follow the\n protocol specification honestly. This document specifies the Schnorr\n NIZK proof in both the finite field and the elliptic curve settings.\n\nStatus of This Memo\n\n This document is not an Internet Standards Track specification; it is\n published for informational purposes.\n\n This is a contribution to the RFC Series, independently of any other\n RFC stream. The RFC Editor has chosen to publish this document at\n its discretion and makes no statement about its value for\n implementation or deploymen 8235 hash http identification key license subject trust nested-reference unchanged",
+      "status": "unchanged",
+      "summary": "This document describes the Schnorr non-interactive zero-knowledge\n (NIZK) proof, a non-interactive variant of the three-pass Schnorr\n identification scheme. The Schnorr NIZK proof allows one to prove\n the knowledge of a discrete logarithm without leaking any information\n about its value. It can serve as a useful building block for many\n cryptographic protocols to ensure that participants follow the\n protocol specification honestly. This document specifies the Schnorr\n NIZK proof in both the finite field and the elliptic curve settings.\n\nStatus of This Memo\n\n This document is not an Internet Standards Track specification; it is\n published for informational purposes.\n\n This is a contribution to the RFC Series, independently of any other\n RFC stream. The RFC Editor has chosen to publish this document at\n its discretion and makes no statement about its value for\n implementation or deploymen",
+      "tags": [
+        "nested-reference",
+        "unchanged"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "IETF",
       "designation": "RFC 8252",
       "download_url": "https://www.rfc-editor.org/rfc/rfc8252.txt",
       "download_urls": [
@@ -109045,6 +109737,39 @@
     },
     {
       "body": "ISO-IEC",
+      "designation": "ISO 18013-7",
+      "download_url": "https://www.iso.org/search.html?q=ISO+18013-7",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO+18013-7"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-18013-7",
+      "id": "ISO-IEC ISO 18013-7",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO 18013-7 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
       "designation": "ISO 18033",
       "download_url": "https://www.iso.org/search.html?q=ISO+18033",
       "download_urls": [
@@ -109111,6 +109836,39 @@
     },
     {
       "body": "ISO-IEC",
+      "designation": "ISO 18370-2",
+      "download_url": "https://www.iso.org/search.html?q=ISO+18370-2",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO+18370-2"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-18370-2-V2016",
+      "id": "ISO-IEC ISO 18370-2 V2016",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO 18370-2 2016 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": "2016"
+    },
+    {
+      "body": "ISO-IEC",
       "designation": "ISO 19005",
       "download_url": "https://www.iso.org/search.html?q=ISO+19005",
       "download_urls": [
@@ -109172,6 +109930,39 @@
       "tags": [
         "cited-by-eu-law",
         "implementing-regulation",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO 20008-2",
+      "download_url": "https://www.iso.org/search.html?q=ISO+20008-2",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO+20008-2"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-20008-2",
+      "id": "ISO-IEC ISO 20008-2",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO 20008-2 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
         "unavailable"
       ],
       "title": null,
@@ -113343,6 +114134,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 412-6",
           "folder": "ETSI/TS-119-412-6-V1.2.1",
           "source": "ETSI/TS-119-412-6-V1.2.1/TS-119-412-6-V1.2.1.pdf",
@@ -113445,15 +114243,24 @@
           "title": "Amending CIRs 2024/2977, 2979, 2980, 2982 \u2014 reference standards and specs"
         }
       ],
-      "parent_specifications": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
       "purpose": null,
       "scope_keywords": [],
-      "search_text": "ISO-IEC ISO/IEC 18013-7 2025 cited-by-eu-law implementing-regulation unavailable 2026-1731 Amending CIRs 2024/2977, 2979, 2980, 2982 \u2014 reference standards and specs 32026R1731",
+      "search_text": "ISO-IEC ISO/IEC 18013-7 2025 cited-by-eu-law implementing-regulation nested-reference unavailable 2026-1731 Amending CIRs 2024/2977, 2979, 2980, 2982 \u2014 reference standards and specs 32026R1731",
       "status": "unavailable",
       "summary": null,
       "tags": [
         "cited-by-eu-law",
         "implementing-regulation",
+        "nested-reference",
         "unavailable"
       ],
       "title": null,
@@ -113565,6 +114372,105 @@
       "title": null,
       "type": "specification",
       "version": "2022"
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO/IEC 18370",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+18370",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+18370"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-18370",
+      "id": "ISO-IEC ISO/IEC 18370",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 18370 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO/IEC 18370-1",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+18370-1",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+18370-1"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-18370-1-V2016",
+      "id": "ISO-IEC ISO/IEC 18370-1 V2016",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 18370-1 2016 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": "2016"
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO/IEC 18370-2",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+18370-2",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+18370-2"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-18370-2-V2016",
+      "id": "ISO-IEC ISO/IEC 18370-2 V2016",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 18370-2 2016 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": "2016"
     },
     {
       "body": "ISO-IEC",
@@ -113884,6 +114790,39 @@
     },
     {
       "body": "ISO-IEC",
+      "designation": "ISO/IEC 20008",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+20008",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+20008"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-20008",
+      "id": "ISO-IEC ISO/IEC 20008",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 20008 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
       "designation": "ISO/IEC 20008-1",
       "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+20008-1",
       "download_urls": [
@@ -113900,6 +114839,13 @@
           "folder": "ARF/TS14-V1.0",
           "source": "ARF/TS14-V1.0/TS14-V1.0.md",
           "version": "1.0"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         }
       ],
       "purpose": null,
@@ -113914,6 +114860,72 @@
       "title": null,
       "type": "specification",
       "version": "2013"
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO/IEC 20008-2",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+20008-2",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+20008-2"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-20008-2",
+      "id": "ISO-IEC ISO/IEC 20008-2",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 20008-2 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO/IEC 20008-3",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+20008-3",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+20008-3"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-20008-3",
+      "id": "ISO-IEC ISO/IEC 20008-3",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 20008-3 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
     },
     {
       "body": "ISO-IEC",
@@ -114148,6 +115160,39 @@
     },
     {
       "body": "ISO-IEC",
+      "designation": "ISO/IEC 23220-3",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+23220-3",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+23220-3"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-23220-3",
+      "id": "ISO-IEC ISO/IEC 23220-3",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 23220-3 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
       "designation": "ISO/IEC 23220-4",
       "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+23220-4",
       "download_urls": [
@@ -114157,13 +115202,22 @@
       "folder": "ISO-IEC/ISO-IEC-23220-4",
       "id": "ISO-IEC ISO/IEC 23220-4",
       "parent_legal_regulations": [],
-      "parent_specifications": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
       "purpose": null,
       "scope_keywords": [],
-      "search_text": "ISO-IEC ISO/IEC 23220-4 unavailable",
+      "search_text": "ISO-IEC ISO/IEC 23220-4 nested-reference unavailable",
       "status": "unavailable",
       "summary": null,
       "tags": [
+        "nested-reference",
         "unavailable"
       ],
       "title": null,
@@ -114247,6 +115301,13 @@
           "folder": "ETSI/EN-319-403-1-V2.3.1",
           "source": "ETSI/EN-319-403-1-V2.3.1/EN-319-403-1-V2.3.1.pdf",
           "version": "2.3.1"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -114338,6 +115399,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 101",
           "folder": "ETSI/TS-119-101-V1.1.1",
           "source": "ETSI/TS-119-101-V1.1.1/TS-119-101-V1.1.1.pdf",
@@ -114413,6 +115481,39 @@
       "purpose": null,
       "scope_keywords": [],
       "search_text": "ISO-IEC ISO/IEC 27006 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
+      "designation": "ISO/IEC 27565",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+27565",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+27565"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-27565",
+      "id": "ISO-IEC ISO/IEC 27565",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 27565 nested-reference unavailable",
       "status": "unavailable",
       "summary": null,
       "tags": [
@@ -116412,6 +117513,39 @@
     },
     {
       "body": "ISO-IEC",
+      "designation": "ISO/IEC 9796",
+      "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+9796",
+      "download_urls": [
+        "https://www.iso.org/search.html?q=ISO%2FIEC+9796"
+      ],
+      "files": {},
+      "folder": "ISO-IEC/ISO-IEC-9796",
+      "id": "ISO-IEC ISO/IEC 9796",
+      "parent_legal_regulations": [],
+      "parent_specifications": [
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        }
+      ],
+      "purpose": null,
+      "scope_keywords": [],
+      "search_text": "ISO-IEC ISO/IEC 9796 nested-reference unavailable",
+      "status": "unavailable",
+      "summary": null,
+      "tags": [
+        "nested-reference",
+        "unavailable"
+      ],
+      "title": null,
+      "type": "specification",
+      "version": null
+    },
+    {
+      "body": "ISO-IEC",
       "designation": "ISO/IEC 9796-1",
       "download_url": "https://www.iso.org/search.html?q=ISO%2FIEC+9796-1",
       "download_urls": [
@@ -117946,6 +119080,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TS 119 411-5",
+          "folder": "ETSI/TS-119-411-5-V2.1.1",
+          "source": "ETSI/TS-119-411-5-V2.1.1/TS-119-411-5-V2.1.1.pdf",
+          "version": "2.1.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 472-1",
           "folder": "ETSI/TS-119-472-1-V1.2.1",
           "source": "ETSI/TS-119-472-1-V1.2.1/TS-119-472-1-V1.2.1.pdf",
@@ -118560,6 +119701,13 @@
         },
         {
           "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
+        },
+        {
+          "body": "ETSI",
           "designation": "TS 119 472-2",
           "folder": "ETSI/TS-119-472-2-V1.2.1",
           "source": "ETSI/TS-119-472-2-V1.2.1/TS-119-472-2-V1.2.1.pdf",
@@ -118678,6 +119826,13 @@
           "folder": "ARF/TS14-V1.0",
           "source": "ARF/TS14-V1.0/TS14-V1.0.md",
           "version": "1.0"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
@@ -118812,6 +119967,13 @@
           "folder": "ARF/TS14-V1.0",
           "source": "ARF/TS14-V1.0/TS14-V1.0.md",
           "version": "1.0"
+        },
+        {
+          "body": "ETSI",
+          "designation": "TR 119 476",
+          "folder": "ETSI/TR-119-476-V1.2.1",
+          "source": "ETSI/TR-119-476-V1.2.1/TR-119-476-V1.2.1.pdf",
+          "version": "1.2.1"
         },
         {
           "body": "ETSI",
