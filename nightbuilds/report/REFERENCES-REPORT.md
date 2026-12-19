@@ -1,6 +1,6 @@
 # Technical references report
 
-Generated: 2026-12-18T15:49:27.669630+00:00
+Generated: 2026-12-19T15:02:19.527175+00:00
 
 Open **`index.html`** in this folder for the interactive version.
 
