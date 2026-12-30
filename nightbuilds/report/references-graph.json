@@ -30134,7 +30134,7 @@
       "to": "ARF EC technical specifications (TS01\u2013TS14) V3.0.0"
     }
   ],
-  "generated_at": "2026-12-29T17:20:16.447217+00:00",
+  "generated_at": "2026-12-30T17:04:31.386583+00:00",
   "nodes": [
     {
       "body": "ARF",
@@ -70571,7 +70571,7 @@
       "files": {
         "html": {
           "path": "standards/IETF/SD-JWT-VC/SD-JWT-VC.html",
-          "sha256": "6aaf5a18f09d04c0ab4d12a3d47fd578ba9004c10ca1868b6dcd9d2c5f985570"
+          "sha256": "266902d94b732b21818df1f8c2af5cd641f31cf042c56ed030846edbb50a3e36"
         }
       },
       "folder": "IETF/SD-JWT-VC",
